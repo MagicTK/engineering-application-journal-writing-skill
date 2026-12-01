@@ -180,6 +180,8 @@ rule, certification of their results, or admission of their full module names.
 
 ### Observation Availability And Counting
 
+For fault decisions with incomplete inputs, consult the [missing-measurement diagnosis guide](diagnosis-with-missing-measurements.md) for stage-level outages, mask dependence and downstream comparisons.
+
 Use this profile when incomplete or differently timed measurements are the
 industrial difficulty. The existing sampling and mask guides already distinguish
 these objects; establish them here before selecting a method or experiment.
