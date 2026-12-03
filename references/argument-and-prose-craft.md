@@ -83,6 +83,37 @@ If Related Work is integrated into the Introduction, first map each retained par
 
 For Results, distinguish the roles of text and figures. The text states and interprets the supported finding; a caption identifies the setup, plotted quantities, and enough context to read the figure. Keep them consistent without requiring the same conclusion to appear three times.
 
+<a id="published-paragraph-review"></a>
+
+### Reading a manuscript alongside published papers / 用已发表范文逐段对读
+
+For a full revision, select three to five published papers that answer different needs. One should face the same engineering decision, another should have comparable measurement or label constraints, and a third can inform the method or comparison design. For each, note the figure, section or PDF page that supports the comparison. A forecasting paper can illustrate how to depict acquisition times. A diagnostic paper with verified class labels is the relevant reference for what a fault-classification result means. The [published evidence index](published-evidence.md) gives examples with passage locations.
+
+逐段对读时，先给现稿每段写一句旁注：它承接上文哪个对象，给读者增加什么事实，留下什么问题。再读范文中承担同一作用的段落，记录可借鉴的推理次序及其适用条件。可以学习作者如何从一个实测现象提出问题。句子、实验结论和未公开素材各有归属。
+
+| Section / 位置 | What to compare in the source and draft / 对读落点 |
+|---|---|
+| Abstract / 摘要 | Trace one engineering decision from the opening phenomenon through the distinguishing operation to the measured outcome. 若只验证了中间量，末句写明这个量；最终任务的效果仍须相应标签验证。 |
+| Introduction / 引言 | Read the last sentence of each paragraph together with the first of the next. Identify what a cited method can recover or decide, which information it needs, and which condition leads to the next family. 引用作者提出的方法时，把引文放在相应姓名后；若数篇工作支撑同一命题，可按命题合写。 |
+| Motivation and problem formulation / 动机与问题定义 | Introduce an observed or explicitly illustrative case. State when the decision is due, what is observable then, and how the outcome is checked. 举例中的两个时刻、受影响的对象和数据单位应能在随后定义中逐一找到。 |
+| Method / 方法 | At a section boundary, carry the preceding output into the first operation that consumes it. Name the object and its units, index or dimensions where these explain the operation. Timing assumptions in equations, captions and algorithm inputs must agree. |
+| Experiment and conclusion / 实验与结论 | State the question before naming the table. Describe comparators once in the setup, then interpret a matched difference and its denominator. 结论区分模型的数学性质、实测结果及仍需在哪些工况验证。 |
+
+**A paragraph transition / 一个段落接口。** Suppose a second gauge reports after a diagnosis has been issued. An introduction can close with “The second gauge can help reconstruct the earlier pressure excursion once its reading arrives.” The next paragraph can open with “At the original decision time, only the first gauge was available to distinguish the two faults.” The returning gauge connects the two paragraphs and motivates a comparison at a specified deadline. 中文可写“第二支仪表恢复上报后，新增读数可以约束此前的压力变化。首次诊断只能依据当时已收到的读数，因此还需判断这部分测量能否区分两类故障。” This is an illustrative scenario, not an empirical result.
+
+**Introducing a pretrained model.** In the second page of their Introduction, Zhao et al. identify the work an expert does when assigning semantic attributes to faults. Once they characterize that work as a language task, introducing a language model has an engineering rationale. They next ask whether its training supplies the required domain knowledge. A paper on numerical measurements needs its own bridge. For example, an estimate of a missing pressure transient could reproduce the operating level shared by two faults. The next paragraph can ask whether adding that estimate changes their relative class scores when both records pass through the same encoder. Only then does pretraining enter the argument as a way to learn the temporal representation. Use the numerical encoder's original study to support its capabilities and paired labeled runs to test the diagnostic claim. [Zhao et al., Control Engineering Practice](https://doi.org/10.1016/j.conengprac.2025.106406) · [Goswami et al., ICML](https://proceedings.mlr.press/v235/goswami24a.html)
+
+引入新技术时，先找出上段末尾尚待解决的具体操作，再从已发表论文中核查该技术能承担这项操作的依据。对读卡可记录“范文及页码／上段留下的问题／本段新增的能力和限制／下一段要检验的判断”。保留这条推理关系，用当前论文的测点、响应和判决时间重写。
+
+**Four passes for a substantial revision / 四轮复核。**
+
+1. **Argument.** Mark the decision, observation and result in each paper and in the draft. Redirect passages whose evidence concerns a different task. 核对摘要、贡献和结论描述的是同一项工程任务。
+2. **Paragraphs.** Read neighboring paragraphs and chapter boundaries in sequence. Repair a jump by supplying the specific missing relationship. A short paragraph that already completes its job may remain short. 重点检查综述转动机、动机转定义、方法总览转分模块。
+3. **Terms and figures.** Follow one example through the symbols, data path, caption and text. Check the verb against the object: instruments record measurements, a model estimates missing values, and a classifier assigns a fault class. 首次引图时，先陈述现象或关系，再将读者引到相应子图。
+4. **Evidence and proof.** Read the tables at publication size, reconcile the denominators and labels, and trace each result sentence back to its unit of evaluation. For a consequential change retain the location, original sentence, revised sentence, source passage and reason. 最后回读摘要中的结果句，确认每项结论都能追溯到对应证据。
+
+For diagnosis, worked examples of acquisition deadlines, missing fractions and downstream outcomes appear in [fault diagnosis with incomplete measurements](diagnosis-with-missing-measurements.md#measurement-loss-example).
+
 ## 6. Remove Defensive And Empty Prose
 
 Classify a flagged sentence before editing it:
