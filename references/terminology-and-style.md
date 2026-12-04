@@ -12,6 +12,12 @@ Terminology hierarchy; variables and model objects; process/case terms; knowledg
 
 ## 1. Terminology Hierarchy
 
+Match the specificity of a noun to the scope of the claim. In a general-method paper, name a quantity by its role in the method (target variable, observed variable from the same stage, or candidate predictor). Use a physical distinction such as measured versus manipulated variable when the algorithm or its assumptions depend on it. In a paper about a named plant or process, the actual equipment, operations, and physical quantities can carry the argument from the introduction onward.
+
+A brief example can clarify either kind of paper. Identify it as an example, explain the mechanism it illustrates, and return to the general claim before defining the method. In a case study, retain the actual variable, unit, and instrument identifier needed to reproduce a result. Check every manuscript in a multi-paper revision separately. A word such as *temperature* may denote an instrument measurement in one section and a probability-calibration parameter in another.
+
+中文：通用方法按变量在算法中的角色表述。若算法依赖变量的物理类别，就保留该区别；若论文的研究对象本就是某条产线，则可直接写具体工序和物理量。引言或动机中的具名例子应有引入和回扣；实验中的仪表编号、单位和任务定义应保留，以便复现。
+
 Named mechanisms and compound module labels require the [shared-bank admission
 check](engineering-application-terminology-bank.md#0-admit-names-not-search-counts),
 including separate verification of Chinese wording. The examples below explain

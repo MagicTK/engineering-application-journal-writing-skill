@@ -211,6 +211,14 @@ Compare propositions before counting words. Identify the actor, the object, the 
 
 In Results, name the comparison before compressing it. Delete a closing sentence that only announces that the preceding numbers “demonstrate an effect.” Keep a closure that identifies a real exception, operating condition or decision; never delete a qualifier just because it lengthens the sentence. 中文：若段末只是再说一次“结果说明参数有影响”，可以删；若限定了哪种工况下没有改善、比较基线或计量口径，则应保留。给作者标明是纠错、可选改写还是待核事实，不把语气偏好列为语法错误。
 
+### Agreement, timing and experimental controls / 数、时点与对照实验
+
+Check whether a list describes simultaneous inputs or alternatives evaluated in turn. If each run designates one target from several instruments, “the estimate for the designated target” is singular. Changing it to “their estimates” changes the classifier input. When “including fallbacks” applies to multiple outcomes, identify the eligible cases in a separate sentence so the qualifier covers every reported outcome.
+
+In an ablation, name the component or training objective that changes and the outcome being compared. “Controls for” implies adjustment for another factor. Use it only when the design actually makes that adjustment. In timing statements, distinguish when a sensor acquires a measurement, when the diagnostic system receives it, and whether using it improves a decision at the stated deadline.
+
+连读修改句前后的段落。段首的 “that comparison” 若可能指向两种比较，就写出本段固定的条件和改变的输入。把图号放在需要图证的判断旁；图本身是讨论对象时，也可以作主语。对照表格中的待测标记检查动词时态，再从编译后的句子核对图号、符号、逗号和空格。
+
 ### Two ways to write about a new production condition / 新工况的两种段落
 
 **A. Predict before target data exist.** P50 (TCYB), abstract, introductory comparisons on pp.1–2 and experiments from p.6, starts from the access restriction on adaptation. An original example: “The inspection model must be set before production starts on a new tool. Historical tools provide labeled traces, but measurements from the new tool are unavailable when the model is selected.” The first sentence fixes the deadline; the second makes *which* adaptation evidence is absent explicit. A paragraph on existing target-data methods can now end with their access assumption. Do not claim that those methods have low accuracy under their intended protocol. The formulation must withhold target data from fitting **and selection**; the experiment withholds complete tool conditions.
