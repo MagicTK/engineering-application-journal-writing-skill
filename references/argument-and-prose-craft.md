@@ -91,6 +91,10 @@ For a first draft or a full revision, select three to five published papers that
 
 Before writing the opening sentences, identify the decision each exemplar motivates, the observation that makes it difficult, and the point at which the paper introduces a particular application. Build the new outline around the present decision and its evidence. State the job of each paragraph and what the next paragraph needs from it. Check that the abstract, method overview, experiments, and conclusion each keep the same meaning of the target, available inputs, and evaluation unit. In a general-method paper, move from variable roles to named instruments when introducing a worked example or a case study. A process-specific paper can introduce the named operation in its first sentence when it defines the problem. Use the same questions during revision to discover omissions across the whole draft.
 
+For the abstract opening, identify the engineering decision, the observations it relies on, and the condition that makes the decision uncertain. Follow that condition into the specific research problem before naming the method. In the introduction, place a source beside the first substantive claim it supports. A paper on industrial imputation can establish a documented pattern of data loss. A study comparing classifiers can establish how researchers have evaluated fault identification with incomplete observations. Check the scope of each attribution and carry the unresolved point into the next paragraph.
+
+摘要起笔先交代工程任务依赖什么信息，继而说明这些信息在什么条件下不足。引言展开同一问题时，在首次陈述已有发现或方法能力处就地给出出处。首先逐句标明范文的作用，再检查本稿中的依据。例如，烧结插补研究可以支持工业缺失模式的描述，故障分类对比研究可以支持补全后判类这一研究路线。每段所需引文取决于其实际论断。
+
 逐段对读时，先给现稿每段写一句旁注：它承接上文哪个对象，给读者增加什么事实，留下什么问题。再读范文中承担同一作用的段落，记录可借鉴的推理次序及其适用条件。可以学习作者如何从一个实测现象提出问题。句子、实验结论和未公开素材各有归属。
 
 | Section / 位置 | What to compare in the source and draft / 对读落点 |
