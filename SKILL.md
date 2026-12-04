@@ -58,6 +58,8 @@ First determine the working mode:
 6. **Review** scientific rigor, writing, evidence, consistency, and layout.
 7. **Finalize and hand off** an authoritative package plus an author action list.
 
+For first drafts and substantive revisions, use the [published-paragraph comparison](references/argument-and-prose-craft.md#published-paragraph-review) when planning the argument. Establish which claims apply to a general method and where the engineering case begins before naming individual instruments or units.
+
 For direct revision, implement and verify the requested changes. Discuss first only when a decision would change task definition, novelty, method meaning, evidence scope, or protected layout.
 
 For abstract/contribution linkage, use [engineering-abstract-contributions](skills/engineering-abstract-contributions/SKILL.md) and its minimal body-synchronization ledger. For authorized training or reruns, use [engineering-experiment-automation](skills/engineering-experiment-automation/SKILL.md); writing alone does not authorize execution. For disputed words, consult [context-sensitive terminology](references/terminology-decisions.md) and [published evidence](references/published-evidence.md), not a universal blacklist.
