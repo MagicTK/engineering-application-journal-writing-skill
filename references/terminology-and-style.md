@@ -276,3 +276,5 @@ Inspect `not X but Y`, `we do not claim`, `this further clarifies`, `it should b
 State the supported scope positively whenever possible. Put a necessary boundary where omission would change the claim: it may be essential in the Abstract or a result sentence. Describe detailed methodological limits in Methods and their consequences in Discussion. Avoid repeating the same caveat unless another statement independently needs it for accuracy. Preserve real uncertainty by naming its source.
 
 For example, `We do not claim universal generalization` can become `The evaluation covers the specified operating conditions` when that is the supported scope. `This further clarifies the effectiveness of our framework` should become a specific measured finding or be deleted. Both changes require inspection of the actual evidence; they are not global replacements.
+
+See [the manuscript and evidence review](manuscript-coherence-and-comparative-visuals.md) for checking these choices across adjacent sentences, methods and experimental figures.

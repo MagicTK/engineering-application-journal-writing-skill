@@ -110,3 +110,5 @@ For revised figures, include the current editable master and fingerprint, human 
 - No blank columns, isolated headings, overlapping content, or clipped objects remain.
 - Upload package contains no unnecessary build artifacts or duplicate image trees.
 - The handoff identifies every unresolved replacement or author action.
+
+For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.

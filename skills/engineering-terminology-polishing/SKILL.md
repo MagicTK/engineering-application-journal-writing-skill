@@ -265,3 +265,5 @@ Before handoff, verify:
 - citations remain attached to the correct claims;
 - author diagnostics and unresolved placeholders are distinct from manuscript-ready prose;
 - layout locks have not been disturbed.
+
+For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.

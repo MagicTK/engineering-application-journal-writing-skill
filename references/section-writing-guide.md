@@ -459,3 +459,5 @@ Captions should be understandable without reading the full paragraph:
 - avoid interpreting results beyond what the figure shows.
 
 In prose, explain why the figure or table matters. Do not simply repeat the caption.
+
+See [the manuscript and evidence review](manuscript-coherence-and-comparative-visuals.md) for checking these choices across adjacent sentences, methods and experimental figures.

@@ -242,3 +242,5 @@ A manuscript is submission-ready only when:
 - claims remain within tested scope;
 - the latest source compiles and the rendered manuscript is professionally readable;
 - remaining author tasks are short, specific, and non-duplicative.
+
+For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.

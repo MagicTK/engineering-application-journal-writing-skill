@@ -235,3 +235,5 @@ Evidence is ready only when:
 - interpretation has a validation route;
 - practical relevance is not inflated into deployment;
 - unresolved tasks are precise and assignable.
+
+For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.
