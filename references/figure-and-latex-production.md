@@ -131,6 +131,16 @@ Revise the authoritative manuscript and assign motivation, overview and module-d
 - Preserve received human-edited PPTX as the current master. Mark stale scene/manifest/object maps and reconcile them intentionally before source-based editing; never regenerate old input over human corrections.
 - Export the approved current master and record its mapping to the paper. A review preview before approval remains a draft derivative.
 
+### Reusing curves, markers and figure components
+
+Before reusing a graphic, identify the quantity represented by each line and marker in the source panel and in the new panel. When two figures show the same measured time window, preserve channel identity, sample times, gaps and trace shape. Label a change of window, normalization or sampling schedule when it affects the comparison. For illustrative traces, keep the conventions consistent and identify the example as schematic.
+
+An observation hidden for training still has a recorded value. Mark the training mask separately so the trace does not imply instrument failure. In a spectrum, the tip of a stem denotes the plotted coefficient or magnitude at its frequency bin. The spacing between stems carries no information about missing time samples.
+
+For each reusable, text-free component from a private figure, keep a local record of the source figure and panel, what the component depicts, permitted edits or uses, and any limits on interpretation or redistribution. Removing labels does not confer permission to publish the component.
+
+**中文使用。** 复用前先核对原图和新图中各条线、各个标记代表的量。同一段实测记录应保留通道身份、采样时刻、缺口和曲线形状。换窗、归一化或采样安排有变且影响比较时，应标明；示意轨迹应说明。训练时遮住的实测值用遮挡标记表示，避免误读为仪表漏采。频谱杆顶表示该频率上的系数或幅值，杆间空白没有时域缺测含义。私稿无字图元在本地记录原图与子图位置、科学含义、可改可用范围及传播限制，去字不构成公开授权。
+
 ### Method identity and interface scope
 
 Use the correct model category, but retain a particular model identity, frozen/trainable status or fixed numerical interface when it defines the proposed operation. For example, modifying a specific encoder's internal update is not an arbitrary-backbone method merely because its diagram says `foundation model`. Use symbolic dimensions and category labels when the derivation and interface genuinely have that scope; put incidental checkpoint choices and run settings in Experiments. P29's Methods and framework caption retain concrete model identities, as documented in [the source notes](published-evidence.md). Neither naming a model nor replacing its name establishes cross-model performance. Keep the diagram, equations and claimed compatibility consistent.
