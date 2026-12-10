@@ -51,3 +51,11 @@
 - **句首成分。** 先判断 *here* 指什么。若上文刚在工艺图中定位一个分岔口，“Here the line splits into two branches”中的 *here* 指具体位置，其后通常可以不加逗号。“Here, we compare the two routing rules”中的 *here* 用来引出本处分析，加逗号合理。若重点是如何比较，可直接写“The ablation compares the two routing rules”，让主语说明这项比较由什么实验完成。
 - **分句边界。** “The encoder extracts local features, and the router selects an expert”包含两个主谓完整的并列分句，通常在 *and* 前加逗号。“The router selects an expert and scales its update”是同一主语支配两个并列谓语，通常不加逗号。“accuracy, recall, and weighted F1”中的最后一个逗号属于串列逗号，按目标期刊的体例统一。若加减逗号仍不能表明哪些项目属于同一组，应重写列表。
 - **技术含义。** 多个词共同作前置修饰语时，可用连字符明确其关系，例如“a two-stage classifier”。数量放在谓语之后时写“the classifier operates in two stages”。遇到“test weighted F1”，先判断权重作用于什么量。若 *weighted F1* 是指标，*test* 指评估数据，应写“weighted F1 on the test set”。“test-weighted F1”容易让读者误以为 *test* 指定了权重规则。保留已定义的模型名、数学下标和 `2026--2030` 一类 LaTeX 范围记号。修改后回读所在段落，并在编译稿中核实符号排版。
+
+### 编辑器侧栏怎样复查当前文稿
+
+在作者已授权的 Chrome 原项目打开正文，记下稿名、节名、可识别的原句和本轮版本。切换项目或章节后，右侧扩展可能仍显示上一篇的建议。若一直空白、仍是旧文或只有侧栏外框，单击 Go 或 Grammarly 侧栏自己的关闭按钮，保留论文标签页。在正文编辑区右下角悬停，待建议计数或 *Reveal More Suggestions in Grammarly* 出现后点击。等它重新绑定文稿，再读建议数量和第一张完整卡。等待后仍无法核对稿名或原句时，记录这个视区未读。连通状态、单独的红点或一个消失的卡片都不足以证明全文已检查。
+
+每轮逐节记下来源位置、建议原句和改法。对折叠或截断的卡片先展开，有同一句多次出现时再读邻句定位。已由作者在线修改的内容作为本轮底本保留，线上和本地并行改动时做三方比较。对数学提示先核源码、显示公式和符号定义；拒绝把命令分隔符当英文标点。修改并保存后再次关闭侧栏，从同一正文入口重新打开，核对遗留和新出现的建议。只有看到绑定正确的视区明确报零，才可记该视区为零。交付时分列有证据的修订、经核保留及未能检查的位置，不上传专名到共享词库。
+
+对于 *Together, these results …*，句首逗号可以成立，但要确认读者能指出所汇总的两个观察。如果前句仅谈验证局限，下一句却在解释模型机制，把有判别力的两个结果移到结论前，或直接点明是哪项对照支持何种判断。
