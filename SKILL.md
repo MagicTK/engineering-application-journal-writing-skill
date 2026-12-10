@@ -212,3 +212,7 @@ Mechanical validation is not scientific approval. A manuscript remains blocked w
 - [`engineering-terminology-polishing`](skills/engineering-terminology-polishing/SKILL.md): constrained language revision.
 - [`engineering-review-response`](skills/engineering-review-response/SKILL.md): point-by-point reviewer replies and verified revision tracking.
 - [`engineering-journal-rigor-review`](skills/engineering-journal-rigor-review/SKILL.md): submission-level review and verification.
+
+## Assigning a manuscript revision
+
+For a full revision, use the [responsibilities and cross-figure review](references/manuscript-coherence-and-comparative-visuals.md) to assign source ownership, connect the abstract and contributions to evidence, and verify the printed framework against its detail figures.

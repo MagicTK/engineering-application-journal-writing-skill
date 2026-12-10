@@ -244,3 +244,7 @@ A manuscript is submission-ready only when:
 - remaining author tasks are short, specific, and non-duplicative.
 
 For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.
+
+## Cross-check with the manuscript
+
+Ask a reader to identify the inputs, operation and consumer from the printed framework and detail figures; verify their answer against the method and the evidence. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

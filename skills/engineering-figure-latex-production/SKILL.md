@@ -112,3 +112,7 @@ For revised figures, include the current editable master and fingerprint, human 
 - The handoff identifies every unresolved replacement or author action.
 
 For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.
+
+## Cross-check with the manuscript
+
+Follow the same quantity between framework, detail, equation and caption before changing its colors or drawing another grid. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

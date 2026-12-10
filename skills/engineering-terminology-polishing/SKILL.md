@@ -267,3 +267,7 @@ Before handoff, verify:
 - layout locks have not been disturbed.
 
 For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.
+
+## Cross-check with the manuscript
+
+After a local grammar edit, check its antecedent, evidence strength and the transition to the next paragraph. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

@@ -201,3 +201,7 @@ The architecture is ready only when:
 - novelty is specific and bounded;
 - terminology remains at the engineering level until model objects are defined;
 - no missing fact has been silently invented.
+
+## Cross-check with the manuscript
+
+End the motivation with the objects defined next. Follow the last sentence of each section into the first claim of the next, then verify the conclusion against the opening claim. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

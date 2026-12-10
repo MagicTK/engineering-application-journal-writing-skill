@@ -149,3 +149,7 @@ description: 工程应用顶刊严谨性审稿 Skill 中文执行版。用于投
 只有当核心主张均有证据、方法语义和数学自洽、划分与对比可辩护、数值跨载体一致、引用真实、工程意义清晰、结论不越界、最新源可编译且页面专业、剩余任务短而具体时，才可判断投稿准备完成。
 
 完整论文可按[从工程问题、实验证据到句子和图](../../references/manuscript-coherence-and-comparative-visuals_CN.md)复核，从初稿贯穿到语法修改后的整章回读。
+
+## 与整篇论文交叉核对
+
+让读者根据刊宽主图、详图指出输入、操作和去向，再查方法与实验证据是否支持这套读法。参见[主子图核验与改稿分工](../../references/manuscript-coherence-and-comparative-visuals_CN.md)。

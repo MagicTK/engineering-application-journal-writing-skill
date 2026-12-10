@@ -173,3 +173,7 @@ t-SNE、attention、heatmap 和 clustering 不证明因果。尽可能使用工�
 每项保留贡献有主张适配证据，按性质采用实验、解析论证或资源验证，不强制每项各有一行删除式消融；有意义的有效性核查不必另立创新点。对比信息访问公平，划分符合实际独立单元，指标一致，鲁棒/泛化主张匹配条件多样性，解释有验证途径，工程相关性未夸大为部署，未解决任务具体可执行。
 
 完整论文可按[从工程问题、实验证据到句子和图](../../references/manuscript-coherence-and-comparative-visuals_CN.md)复核，从初稿贯穿到语法修改后的整章回读。
+
+## 与整篇论文交叉核对
+
+向复核者交代留出单位、训练和选参可见信息、核心对照，以及结果不利时应收窄的主张。参见[主子图核验与改稿分工](../../references/manuscript-coherence-and-comparative-visuals_CN.md)。

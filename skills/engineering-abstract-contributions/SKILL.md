@@ -56,3 +56,7 @@ Map only necessary body synchronization: Introduction method paragraph and contr
 - Contributions do not duplicate each other or upgrade untested generalization, causality or deployment.
 - Necessary qualifications remain; defensive filler and cosmetic word bans do not.
 - Scientific questions and student figure/result tasks are separate from author wording choices.
+
+## Cross-check with the manuscript
+
+For each contribution, identify the problem condition, the operation that changes the decision, and the comparison that could challenge it. Re-read the abstract after the experimental scope is settled. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

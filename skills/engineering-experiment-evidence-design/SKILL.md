@@ -237,3 +237,7 @@ Evidence is ready only when:
 - unresolved tasks are precise and assignable.
 
 For a full manuscript, use [Revise the engineering argument and its evidence](../../references/manuscript-coherence-and-comparative-visuals.md) from first draft through the final read after copyediting.
+
+## Cross-check with the manuscript
+
+Give the next reviewer the unit held out, the training and selection information, the relevant control and the claim affected by a negative result. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).

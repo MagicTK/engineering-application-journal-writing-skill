@@ -90,3 +90,7 @@ LaTeX 无报错不等于排版和科学内容通过。
 - 交接清单覆盖所有替换项和作者任务。
 
 完整论文可按[从工程问题、实验证据到句子和图](../../references/manuscript-coherence-and-comparative-visuals_CN.md)复核，从初稿贯穿到语法修改后的整章回读。
+
+## 与整篇论文交叉核对
+
+改颜色或重复画网格前，先沿框架图、详图、公式和图注核对同一对象。参见[主子图核验与改稿分工](../../references/manuscript-coherence-and-comparative-visuals_CN.md)。

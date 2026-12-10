@@ -201,3 +201,7 @@ Before handoff, verify:
 - seminal sources support foundational facts;
 - wording is not copied from the corpus;
 - the literature position can be examined by appropriate analysis or experiments.
+
+## Cross-check with the manuscript
+
+Use early references to establish the task. Once comparisons start, name the technical intervention, evidence and limitation relevant to this paper. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
