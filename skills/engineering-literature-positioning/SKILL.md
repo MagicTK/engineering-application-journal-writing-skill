@@ -166,6 +166,8 @@ Group by the argument needed to establish the gap. For each subsection:
 
 Do not end every paragraph with the same `However, ...` construction. Let the reviewed themes converge on the study's supported position without repeating the Introduction. Judge a closing synthesis by its [argument function](../../references/section-writing-guide.md#4-related-work), not by whether it adds another gap.
 
+In an opening background paragraph, support a process-level claim with the appropriate authority at the sentence end. In a method comparison, name the authors when useful and identify their actual task, the object their method processes, and the technical change it makes. Explain how that change leads to the question addressed by the next paper or by the present study. For example, a study that routes language tokens can establish the choice of one expert per token. A plant-wide diagnostic study must separately justify routing a stage window and evaluate the resulting diagnosis. Use this check when drafting and when reviewing a paragraph that reads like a list of citations.
+
 ## 10. Citation Planning
 
 Create a citation map before adding references:
