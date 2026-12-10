@@ -271,3 +271,9 @@ For a full manuscript, use [Revise the engineering argument and its evidence](..
 ## Cross-check with the manuscript
 
 After a local grammar edit, check its antecedent, evidence strength and the transition to the next paragraph. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+## Proofread the revision that readers will see
+
+Apply the same checks during drafting and after revision. In a description of a defined pair of experiments, “each of the two sweeps” identifies that pair. “Each sweep” also works if the pair was just named. “Two sweeps” introduces the experiments for the first time. Read introductory conditions and lists aloud to check where the grouping changes. Define technical abbreviations at first use and preserve the spelling of cited methods and official institutions.
+
+When a live Grammarly check is requested, review each suggestion against its exact sentence. Every later change to the manuscript text, including a change made after scientific review, reopens the proofreading check for that revision. Record the source version and repeat the live check on the affected files. Revisit the abstract, first definitions and captions if the change affects them. Before delivery, cover the complete current manuscript. A previous count establishes only what was visible in the version and source file reviewed. See [the worked examples and revision record](../../references/manuscript-coherence-and-comparative-visuals.md#proofreading-after-a-later-revision).
