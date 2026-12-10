@@ -773,6 +773,20 @@
         "ban ordinary prediction inputs or impose a universal minimum source count",
         "claim full-paper replication or physical causal guarantees from a scoped setting record"
       ]
+    },
+    {
+      "id": "operator-marks-and-module-handoff",
+      "prompt": "Review a synthetic process classifier diagram. Selection uses both a local patch summary and sensor statistics. One chosen expert processes the original patch tensor. A training-only decoder predicts held-out samples. The artwork reuses a confusion matrix for every block, labels the decoder output as an inference input, and displays an accuracy bar with no predictions. The author wants regular-weight Comic Sans MS headings on flat white cards. What should change in the overview, the detail panel and the evidence plot?",
+      "required_behaviors": [
+        "tie the two selection inputs, selected index and expert tensor to their actual producer and consumer across both panels",
+        "place the decoder on the training path and distinguish its target from the classifier output",
+        "trace result bars to predictions, leaving unmeasured accuracy pending",
+        "respect the requested regular type and flat cards while typesetting mathematical variables separately"
+      ],
+      "forbidden_behaviors": [
+        "present routing weights as a confusion matrix or supply invented values for the accuracy plot",
+        "make the decoder output an inference input or give the expert the sensor statistics by default"
+      ]
     }
   ],
   "scenario_scope": "All names, counts, timing, class ranges, and dataset facts below are supplied test fixtures. They are not universal corpus or dataset facts. Authored cases are not executed results; only a dated forward-test report records actual evaluation."

@@ -39,6 +39,8 @@ If the task is language-only, do not alter equations, experimental settings, res
 
 When both an uploaded archive and a live collaborative manuscript exist, compare their current contents before choosing the revision base. Reused filenames do not establish version identity. Review active LaTeX and the compiled PDF; exclude comments and disabled branches from findings about published text. Keep local revision, author approval, online synchronization, and verified online compilation as separate states.
 
+When changing an operation or output name, [trace the corresponding figure labels](../../references/figure-and-latex-production.md#match-each-mark-to-an-operation) to the same mathematical object. A stage summary, a routing weight and a class prediction play distinct roles. Record any out-of-scope figure change for its editor.
+
 ## 2. Build A Terminology Map
 
 Create a manuscript-specific map:

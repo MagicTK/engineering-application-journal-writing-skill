@@ -66,6 +66,25 @@ must remain pending until it occurs; carry forward existing scoped approval and
 explicit authority to continue multiple stages without repetitive confirmation.
 Record delegated design choice as delegation, not as a human review.
 
+### Match each mark to an operation
+
+On the first draft, write down what passes between two adjacent modules. Locate its producer and consumer in the equations or implementation, along with its indices and when it is available. Use that object as the overview's output label and the expanded module's input label. If the object is reduced along an axis between panels, show where that reduction happens. Draw separate arrows when an operation receives both encoded features and measured-variable statistics.
+
+| Scientific object | Drawing and check |
+|---|---|
+| Measurements from several instruments | Plot acquisition events on an axis with a time unit. Give markers at a common scheduled time the same horizontal coordinate. A missing scheduled measurement, an unscheduled instant and a hidden training target have different meanings. Distinguish the ones that occur in the method. |
+| Local sequence and frequency coefficients | Use ordered segments for patches and stems for discrete frequencies. If the transform consumes real and imaginary coefficients, label the two components. Spectral magnitude describes a different input. |
+| Weights, selection or class counts | For a pairwise weight matrix, name the row and column objects and state what each cell represents. For selection from a shared set of experts, show the selected index and the transformation it activates. Reserve a confusion matrix for counts or rates indexed by the reference and predicted classes. |
+| A representation with several indexed axes | Use labeled slices when the reader needs to see which indices survive. Expand a single slice in the detail panel. A decorative stack of repeated heatmaps obscures whether the operation preserves, averages or selects an axis. |
+
+At revision, trace an input through the classifier at inference time. Then trace a labeled and an unlabeled training input if both are supported. A teacher target, reconstruction loss or fitting-only calibration belongs on the path that actually uses it. Preserve shared weights across views when the inputs differ. A frozen encoder can still transmit gradients to a trainable module upstream, so distinguish parameter updates from data flow. Keep the overview to the dependencies needed to follow a decision. Expand a dense operator in its own panel with the same symbols and include its equation only if the drawing leaves the operation ambiguous.
+
+For a measured panel, identify the underlying records, unit of observation, comparison group and aggregation rule before plotting. A measured gap rate needs a numerator and denominator, and an interval across runs needs the run-level values and interval definition. Use a contextual schematic to explain acquisition or masking while records are pending. Keep such a schematic visibly distinct from measured results.
+
+When an author requests the regular-weight journal style, set titles and labels in the same selected face, such as Gill Sans MT Regular or Comic Sans MS Regular, with a dark module-colored ink. Set mathematical variables in italic with Cambria Math and upright operators and units. Check actual font availability, mark shapes, line breaks and labels at the printed width. An approved handwritten text face can sit on a uniform white or pale solid background. Inspect the text and its background together for pasted color patches.
+
+**中文使用。** 首稿先核对算子的输入、输出、轴和可用时点。采样轨迹标明横轴与单位，频率杆明确实部、虚部或幅值，权重矩阵交代行、列与单元格的含义。总图输出与子图入口使用同一个量，若中间有平均或选择，画出相应步骤。润色时各走一遍训练和诊断路径，将教师、重建、只在拟合阶段使用的校准接到实际使用它们的对象。实测部分从原始记录或核实的汇总表作图，核对分母、统计单位和跨运行区间。采用作者指定的常规字重时，标题与标注统一用 Gill Sans MT 或 Comic Sans MS，文字可用模块所属色系的深色，Cambria Math 中的变量斜体、算子和单位正体。按实际刊宽检查色块、字形和箭头落点。
+
 ## 3. Visual Design Rules
 
 ### Optional flat scientific diagrams and actual typography

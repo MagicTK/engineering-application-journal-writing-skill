@@ -31,6 +31,8 @@ description: 工程应用论文图表与 LaTeX 生产 Skill 中文执行版。�
 
 新增、改名或翻译科学标签时，执行[名称与译名核查](../../references/figure-and-latex-production.md#scientific-names-and-translations)，分清来源专名、作者自提名与通用类别。仅改颜色/字体不授权改名，也不要求对所有未改标签重新做文献审查。
 
+首稿及修订时，[按算子含义选择图形](../../references/figure-and-latex-production.md#match-each-mark-to-an-operation)。将总图的输出与子图入口、正文公式逐一对齐，再分别追踪训练与诊断路径。
+
 ## 四、保护证据真实性
 
 - 结果依赖图必须使用真实、可追溯数据。

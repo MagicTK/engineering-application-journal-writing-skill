@@ -42,6 +42,8 @@ For introduced, renamed or translated scientific labels, use the [name and trans
 
 For non-measured framework, algorithm flow, system structure, motivation and mechanism diagrams, choose an available tool that preserves scientific structure and the required editable source. The [AstraDraw → editable PPT → human revision → paper pipeline](../../references/astra-editable-figure-pipeline.md) is optional, not an installation prerequisite. Route measured/result-dependent panels to real data and reproducible plotting; classify mixed panels separately. Resume an existing editable master for local object changes.
 
+During drafting and revision, [match the marks to the operation](../../references/figure-and-latex-production.md#match-each-mark-to-an-operation). Follow the same quantity across the overview, enlarged panel and equation, and check the paths used in fitting and diagnosis separately.
+
 ## 3. Protect Evidence Integrity
 
 - Result-dependent figures require verified source data.
