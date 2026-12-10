@@ -118,7 +118,8 @@ A font name alone does not determine mathematical appearance. Check regular vers
 Revise the authoritative manuscript and assign motivation, overview and module-detail roles before redrawing during a coordinated paper/figure revision. Inspect localized before/after crops and the full composition, including pixel-level protected regions where practical. Keep real result plots pending until their data exist. PNG-only or crop-preservation requests override the optional editable-PPT route below; do not convert, redraw or add deliverable formats solely for workflow uniformity.
 
 - Make the engineering object or data condition legible before model internals.
-- Use consistent color semantics across all figures.
+- Place the compiled motivation, overview and method-detail figures together at their intended single- or double-column widths. Compare the visible weight of corresponding frames and arrows. Follow a quantity from the overview through its detail panel and into the text, checking that its symbol, color and legend retain their meaning. If a color or marker takes a different role within a panel, label that role locally.
+- 同篇论文的动机图、主图和方法子图应从编译稿按各自实际刊宽并排或上下对照。比较同类框线和箭头的粗细，再沿同一个量核对主图、子图、图例和正文中的符号、颜色与含义。局部图中若复用颜色或标记表示另一种对象，应在该处说明。
 - Keep arrows unambiguous: data flow, material flow, control signal, learned relation, and causal direction are not interchangeable.
 - Avoid titles embedded inside figures when the caption and panel labels already provide structure.
 - Use readable text at final print size; do not rely on zoom.
