@@ -241,3 +241,9 @@ For a full manuscript, use [Revise the engineering argument and its evidence](..
 ## Cross-check with the manuscript
 
 Give the next reviewer the unit held out, the training and selection information, the relevant control and the claim affected by a negative result. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+## Check that the proposed comparison can answer the question
+
+For a removal or masking experiment, count the observations eligible for removal in each group. Work out whether the stated rule can produce each planned subgroup and how many observations it removes on average. If point and block removal produce different losses, match retained counts before attributing a difference to temporal placement. Report the number of eligible pairs or parent runs for every conditional rate. When that count is zero, the rate cannot be estimated.
+
+In a paired comparison, identify what changes between the two views. The correctness of a fixed teacher prediction against the same label is constant within a pair, even when the student input changes. A prediction recomputed on the reduced view can change. State which of these quantities the experiment measures before interpreting an acceptance rate.
