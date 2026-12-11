@@ -67,6 +67,8 @@ Do not call two datasets complementary unless their evidential roles are stated.
 
 Reuse source-verified settings before asking the author. Record source version/page or file/config/hash, raw points, windows, independent events, class range, sampling interval, condition splits and unlabeled-data access; same dataset name is not a version identifier. Use [the data-version record](../../assets/templates/data-version-record.md) when these facts affect comparability. Diagnose transcription/export conflicts before proposing a matched rerun; do not silently blend result populations.
 
+A simulator or equipment manual can give the unit of a physical flow while the exported column holds a valve command or a scaled reading. Trace the field from the dictionary to the release before applying a conversion or embedding its unit. Retain the released scale and record an unknown unit when that link is undocumented.
+
 Define low-label, few-shot, zero labeled target-condition data, and unseen fault-class zero-shot separately. Labels reserved for final evaluation cannot select the model. Training-query supervision, documented validation-query model selection and labels acquired through a declared active-learning pool have different, potentially valid roles; identify the actual stage and permissions. Do not invent a validation split to justify selection. Adjacent/non-overlapping windows do not by themselves constitute independent shots. Verify the actual condition-by-class file matrix rather than assuming a full factorial dataset. Apply [task and representation boundaries](../../references/research-planning-and-contribution.md) when missingness, tokenization, multi-label claims, or early-fault timing matters.
 
 ## 4. Audit Data Provenance And Splits
@@ -86,6 +88,8 @@ Record:
 Prevent leakage across the operational unit that matters. A random window split may be invalid when adjacent windows come from the same run or product. If the available files cannot be traced to distinct acquisitions, report the file and window counts and leave the number of independent acquisitions unresolved.
 
 For windows labeled from a control log, state whether the classifier is meant to identify the command in effect or the resulting physical state. The process response can still be changing while the command is constant. To label an interval as settled, give the independent basis for that label, such as measured responses meeting a stated settling criterion. Compare methods using the same target, treatment of transitions, and eligible test windows.
+
+Across operating points, the same disturbance label can cover different intervention histories. Count the windows from each acquisition that share a command setting and elapsed time since the change. Check the preceding setting and dwell time where the process has memory. Distinguish matching interventions across acquisitions from comparing two classifiers on the same target window. Assess repeatability at the level of the original acquisitions.
 
 For an evaluation on a second data release, document the frozen parameters, column mapping, overlap check, and any shared simulator or production source. Choose the sampling unit before scoring. Report both absolute scores and the paired difference with its interval, including a small or reversed difference. Say which fitted models and which population of runs the interval covers.
 
