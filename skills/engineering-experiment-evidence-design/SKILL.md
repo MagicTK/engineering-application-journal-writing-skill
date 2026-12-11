@@ -200,6 +200,8 @@ Flag transcription errors separately from missing experiments.
 
 When a multiclass diagnosis also triggers a normal/fault alarm, match the two models on the same test objects and training repetitions. Count normal objects called faulty and faulty objects called normal using their respective class totals. A wrong fault subtype still triggers an alarm. Report both rates and their paired directions alongside the multiclass score when the operational interpretation depends on them. Estimate uncertainty at the independent run or batch level.
 
+When recall rises for one fault class, check how often each fitted model predicts that same class on truly normal records. Use the same test records for both models. Report the change in correct calls among records of the fault class and the change in false calls among normal records, with each group’s denominator. Identify the fitted pair covered by the comparison. If the fault was chosen after inspecting the results, describe the comparison as a post hoc error analysis.
+
 When a comparison table reuses published results, check both the mean and its reported spread against the source for the same method, class, and metric. If the spread alone has changed, locate the newer run record or correct that cell. For a sensitivity sweep, check a stated minimum or maximum against every tested setting, including the endpoints. When a regenerated plot carries an older seed in its file metadata, identify the checkpoint and the plotting inputs before naming the run in the paper.
 
 ## 13. Result Writing
