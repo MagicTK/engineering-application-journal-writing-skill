@@ -85,6 +85,10 @@ Record:
 
 Prevent leakage across the operational unit that matters. A random window split may be invalid when adjacent windows come from the same run or product.
 
+For an evaluation on a second data release, document the frozen parameters, column mapping, overlap check, and any shared simulator or production source. Choose the sampling unit before scoring. Report both absolute scores and the paired difference with its interval, including a small or reversed difference. Say which fitted models and which population of runs the interval covers.
+
+To test how a fitted routing mechanism affects predictions, keep local inputs and weights fixed and record both routing decisions and final predictions for each object. Count changed routes per eligible stage and changed diagnoses per product or window. Check archived discrete decisions and numerical outputs separately. If numerical tolerances or eligibility rules change, retain the original check and document when the change was made relative to examining the new results.
+
 ## 5. Choose Comparisons By Assumption
 
 Use a layered comparison set when appropriate:
