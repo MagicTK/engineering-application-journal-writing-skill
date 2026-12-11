@@ -39,11 +39,13 @@ Make each method sentence inherit a meaningful object or requirement. Connect op
 
 For contributions, distinguish the overarching advance from supporting mechanisms. Explain why one component's output enables another component or fulfills an engineering requirement. Standard encoders may support a contribution without being individually novel. Routine case studies validate a contribution; an original dataset, deployment or empirical finding can itself be a contribution if established.
 
-Length follows the journal rule, information needed and author preference. Around 200 words can be a useful author target; it is neither a quality threshold nor a universal engineering-journal requirement. Do not pad a complete abstract to a target or omit a necessary relationship to shorten it. Quantitative results are optional unless required by the venue; verified numbers are not universally prohibited.
+Length follows the journal rule, information needed and author preference. Around 200 words can be a useful author target; it is neither a quality threshold nor a universal engineering-journal requirement. Do not pad a complete abstract to a target or omit a necessary relationship to shorten it. Check the target journal's abstract requirements and the author's preference for numerical reporting. For a qualitative abstract, keep settings and scores in Experiments. Close with the decision tested in each case and what the comparison established. If performance differed across cases, preserve that difference when removing the numbers.
 
 ## Return A Decision-Ready Proposal
 
 Provide the proposed text, word-count convention, and a short edit ledger. When requested, compare a small number of meaningfully different emphases, not many near-identical paraphrases.
+
+Trace one intermediate quantity through the draft. For example, when groups of variables contribute a feature for diagnosis, the abstract explains what distinction survives grouping. Motivation shows a condition in which losing that distinction matters. The contribution names the design choice that preserves it. The overview then identifies the feature's inputs and the operation that consumes it. Keep its name and scope consistent across these passages.
 
 Map only necessary body synchronization: Introduction method paragraph and contributions; Motivation/problem boundary; Overview; module transitions; diagram/caption labels; result interpretation; Discussion and Conclusion. Give exact original, replacement, PDF page plus source locator, reason and evidence. Do not update source or Overleaf in discussion-only mode.
 

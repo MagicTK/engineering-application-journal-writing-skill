@@ -48,7 +48,7 @@ During drafting and revision, [match the marks to the operation](../../reference
 
 - Result-dependent figures require verified source data.
 - Illustrations may clarify known process facts but must not fabricate equipment, signals, or operating relationships.
-- Arrows must distinguish material flow, data flow, control flow, learned interaction, and causal direction.
+- Trace each arrow to the material, observation, feature, decision, or training signal that crosses it. When two objectives train a shared encoder, show the shared features branching to their respective heads. If their losses combine, join them at the training objective. A direct arrow between the heads requires one head to consume an output of the other.
 - Attention, embedding, and heat-map views must be captioned as their defined internal quantities.
 - Preserve raw assets and a replacement map for generated drafts.
 - Visual acceptance, scientific validation, execution authorization and publication permission are separate, version-bound records.
@@ -82,6 +82,8 @@ After each material change:
 6. verify caption, text, table, and bibliography consistency.
 
 A successful LaTeX build is not a visual or scientific pass.
+
+For a BibTeX manuscript, check which bibliography the root document actually compiles. Trace the database and style from the clean build's `.aux` and BibTeX log to the generated `.bbl`. Check the cited keys and the printed author order, journal or proceedings title, year, pages or article number against the records. A project may include a `.bib` while printing hand-written entries or a stale `.bbl`. When converting, preserve citation keys and verified metadata, including DOI. Apply the journal's display requirements through its style and inspect the resulting PDF. For biblatex/Biber, use the corresponding `.bcf`, Biber log and `.bbl`.
 
 ## 7. Organize The Delivery
 
