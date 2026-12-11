@@ -208,6 +208,8 @@ When a multiclass diagnosis also triggers a normal/fault alarm, match the two mo
 
 When recall rises for one fault class, check how often each fitted model predicts that same class on truly normal records. Use the same test records for both models. Report the change in correct calls among records of the fault class and the change in false calls among normal records, with each group’s denominator. Identify the fitted pair covered by the comparison. If the fault was chosen after inspecting the results, describe the comparison as a post hoc error analysis.
 
+When an analysis selects confident and correct predictions, identify the class score, its threshold, and the reference labels. Count the records meeting the confidence threshold, those classified correctly, and those meeting both conditions. Give the true-class counts in the intersection. If no normal records qualify, report the false-alarm count and its denominator among all normal records before selection. A conditional rate for normal operation is then undefined. Limit the finding for the selected records to the fault classes they represent.
+
 When a comparison table reuses published results, check both the mean and its reported spread against the source for the same method, class, and metric. If the spread alone has changed, locate the newer run record or correct that cell. For a sensitivity sweep, check a stated minimum or maximum against every tested setting, including the endpoints. When a regenerated plot carries an older seed in its file metadata, identify the checkpoint and the plotting inputs before naming the run in the paper.
 
 ## 13. Result Writing
