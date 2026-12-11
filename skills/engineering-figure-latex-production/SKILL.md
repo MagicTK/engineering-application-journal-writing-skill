@@ -116,3 +116,5 @@ For a full manuscript, use [Revise the engineering argument and its evidence](..
 ## Cross-check with the manuscript
 
 Follow the same quantity between framework, detail, equation and caption before changing its colors or drawing another grid. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+When a figure shows a score bound, draw the change a particular example actually makes separately from the range of changes the bound allows. Use a shared zero or decision threshold. Reuse the same reference point when comparing a global bound with a tighter bound for one observation. Before accepting a generated sketch, calculate the sign of every example outcome and check the side of the threshold on which its marker appears. If the example has no ground-truth label, describe a change in rank without assigning correctness.
