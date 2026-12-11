@@ -91,6 +91,8 @@ For an evaluation on a second data release, document the frozen parameters, colu
 
 To test how a fitted routing mechanism affects predictions, keep local inputs and weights fixed and record both routing decisions and final predictions for each object. Count changed routes per eligible stage and changed diagnoses per product or window. Check archived discrete decisions and numerical outputs separately. If numerical tolerances or eligibility rules change, retain the original check and document when the change was made relative to examining the new results.
 
+For a classifier that combines a base score with an optional branch, record the weight chosen on source validation for each fit and transfer direction. When the selected weight is zero, verify identical target decisions and attribute those predictions to the base classifier. On the same windows, distinguish corrections, newly introduced errors, and switches between incorrect classes. Report class-specific consequences, including false alarms during normal operation, when accuracy and macro-F1 give different impressions.
+
 ## 5. Choose Comparisons By Assumption
 
 Use a layered comparison set when appropriate:
