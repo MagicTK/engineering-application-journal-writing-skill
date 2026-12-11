@@ -53,6 +53,8 @@ During drafting and revision, [match the marks to the operation](../../reference
 - Preserve raw assets and a replacement map for generated drafts.
 - Visual acceptance, scientific validation, execution authorization and publication permission are separate, version-bound records.
 
+If the model retains an unobserved interval’s duration and variable identity, trace that interval to its position in the input sequence. Use distinct symbols for the retained position and batch padding. State whether the model returns a diagnosis when the entire window has no measurements. Draw the query’s visible range from the implemented attention mask, checking whether the query can attend to itself. Label the range as permitted access. Claims about learned attention weights require measured weights.
+
 ## 4. Design For Final Print Size
 
 - Choose single or double column from information density.
