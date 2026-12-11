@@ -194,6 +194,8 @@ Check:
 
 Flag transcription errors separately from missing experiments.
 
+When a comparison table reuses published results, check both the mean and its reported spread against the source for the same method, class, and metric. If the spread alone has changed, locate the newer run record or correct that cell. For a sensitivity sweep, check a stated minimum or maximum against every tested setting, including the endpoints. When a regenerated plot carries an older seed in its file metadata, identify the checkpoint and the plotting inputs before naming the run in the paper.
+
 ## 13. Result Writing
 
 For each subsection:
