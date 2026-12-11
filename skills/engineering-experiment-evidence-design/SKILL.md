@@ -83,7 +83,9 @@ Record:
 - repeated products, runs, patients, machines, or production campaigns;
 - class distribution and imbalance handling.
 
-Prevent leakage across the operational unit that matters. A random window split may be invalid when adjacent windows come from the same run or product.
+Prevent leakage across the operational unit that matters. A random window split may be invalid when adjacent windows come from the same run or product. If the available files cannot be traced to distinct acquisitions, report the file and window counts and leave the number of independent acquisitions unresolved.
+
+For windows labeled from a control log, state whether the classifier is meant to identify the command in effect or the resulting physical state. The process response can still be changing while the command is constant. To label an interval as settled, give the independent basis for that label, such as measured responses meeting a stated settling criterion. Compare methods using the same target, treatment of transitions, and eligible test windows.
 
 For an evaluation on a second data release, document the frozen parameters, column mapping, overlap check, and any shared simulator or production source. Choose the sampling unit before scoring. Report both absolute scores and the paired difference with its interval, including a small or reversed difference. Say which fitted models and which population of runs the interval covers.
 
