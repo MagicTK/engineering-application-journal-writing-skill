@@ -173,6 +173,8 @@ Choose metrics based on task and class distribution:
 
 State averaging definitions. Recompute aggregates from class support when possible. Do not mix macro, micro, weighted, and overall accuracy in prose.
 
+Export the inference weights and fitted preprocessing constants, omitting optimizer state and training-only branches. Reload the package and compare its decisions with the source checkpoint on the same inputs. For windowed diagnosis, name the start and end events, such as reading a completed window and returning its class. Identify the checkpoint timed. If it was a warm-up model, measure the selected final classifier before reporting its latency.
+
 ## 11. Statistical And Reproducibility Discipline
 
 Use repeated runs, uncertainty, or statistical tests when stochastic variation could change the conclusion, especially for small gains. Match the repetition plan and independent units to the claim and budget; a single reported run does not support statistical significance. Apply [the evidence guide](../../references/experiment-evidence-design.md) for constraint interactions, noise-label semantics, explanation perturbations, and repetition design; use [the efficiency and routing playbooks](../../references/topic-playbooks.md) for MoE or end-to-end cost claims.
