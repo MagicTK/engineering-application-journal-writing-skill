@@ -93,6 +93,8 @@ To test how a fitted routing mechanism affects predictions, keep local inputs an
 
 For a classifier that combines a base score with an optional branch, record the weight chosen on source validation for each fit and transfer direction. When the selected weight is zero, verify identical target decisions and attribute those predictions to the base classifier. On the same windows, distinguish corrections, newly introduced errors, and switches between incorrect classes. Report class-specific consequences, including false alarms during normal operation, when accuracy and macro-F1 give different impressions.
 
+When several fits classify the same rare cases, link their predictions by physical sample. Give the total number of distinct samples in the class, how many were detected at least once, and the number of fits that detected each one. For a paired intervention, report errors corrected and introduced per fit alongside this sample coverage.
+
 ## 5. Choose Comparisons By Assumption
 
 Use a layered comparison set when appropriate:
@@ -279,6 +281,8 @@ When comparing a nonlinear window transformation with averaging first, state whe
 When a comparison subsamples a periodic acquisition schedule, count the window-start phases that the chosen stride actually tests. A stride divisible by every sampling period can give thousands of test windows at a single phase. Score each comparator on the same window identifiers, training allocation, and optimization seed before comparing their errors. Report repeated-fit results on the full test grid separately. If normal-state recall collapses, use the already fitted classifiers to check whether the error is present on the training trajectories as well. Identify any exact training windows reused in this diagnostic.
 
 In semisupervised diagnosis, distinguish a change to the auxiliary objective from a change in access to unlabeled records. To attribute a gain to those records, fix the labeled allocation, architecture, objectives, model-selection protocol and held-out evaluation. Fit with and without the extra unlabeled examples. Where only a predictor or loss has been removed, attribute the comparison to that intervention and identify the data-access question that remains open.
+
+If a training example includes neighboring records, apply the visibility restriction to each neighbor at its original position. Closing the gaps changes which records fall inside the window. Refit preprocessing statistics and reference banks using only records visible to that fit, and verify the identities actually read. Evaluate both fits on the same held-out records with the same input visibility.
 
 If access to extra training records changes which cases reach a fallback branch, compare both complete systems on the same full test set. Compare the branch predictions on the cases both systems send to that branch. Report each system’s referral coverage and their overlap as counts out of the eligible test total and as percentages. The overlap count is the denominator for the paired branch comparison. If shared hyperparameters were chosen only during development with the full training pool, state that the comparison is conditional on those settings.
 
