@@ -124,6 +124,8 @@ Give each core design claim evidence appropriate to its scope. When a component 
 
 Avoid arbitrary combinations that cannot be interpreted. A coupled component may need a valid replacement or joint-interaction test rather than deletion. A correct derivation can establish a structural property within its assumptions; empirical benefit and numerical implementation claims need their own appropriate evidence. A validity-only control need not become another novelty item. If a full-model result is reused, it must match the main comparison. Independently repeated runs under the same settings may differ; identify their run populations rather than forcing numerical equality.
 
+For a mechanism comparison, name the operation replaced, the components held fixed and the parameters refitted. If the replacement also changes model capacity, the measured difference applies to the full replacement. A different architecture evaluated on the same inputs answers which complete predictor performed better under those conditions. Record when its design was specified and its implementation fixed relative to disclosure of the first test results. For a design implemented after those results became known, state how its checkpoint was selected and whether the same test set was reused.
+
 ## 7. Use Sensitivity Selectively
 
 Analyze only parameters central to the scientific mechanism or practical operation:

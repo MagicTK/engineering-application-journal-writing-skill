@@ -41,6 +41,8 @@ For contributions, distinguish the overarching advance from supporting mechanism
 
 Length follows the journal rule, information needed and author preference. Around 200 words can be a useful author target; it is neither a quality threshold nor a universal engineering-journal requirement. Do not pad a complete abstract to a target or omit a necessary relationship to shorten it. Check the target journal's abstract requirements and the author's preference for numerical reporting. For a qualitative abstract, keep settings and scores in Experiments. Close with the decision tested in each case and what the comparison established. If performance differed across cases, preserve that difference when removing the numbers.
 
+When a simple reference performs best, make that model the subject of the abstract's result sentence. For example, “On the held-out production runs, ridge regression gave the smallest prediction error.” In the introduction, state what the proposed operation changes and how it was tested. In Results, give the paired difference on the stated metric and identify where the ordering changed, if it did. Carry the observed ordering and its operating conditions into the conclusion.
+
 ## Return A Decision-Ready Proposal
 
 Provide the proposed text, word-count convention, and a short edit ledger. When requested, compare a small number of meaningfully different emphases, not many near-identical paraphrases.
