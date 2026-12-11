@@ -61,4 +61,4 @@ Map only necessary body synchronization: Introduction method paragraph and contr
 
 ## Cross-check with the manuscript
 
-For each contribution, identify the problem condition, the operation that changes the decision, and the comparison that could challenge it. Re-read the abstract after the experimental scope is settled. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+For each contribution, identify the problem condition, the operation that changes the decision, and the comparison that could challenge it. Re-read the abstract after the experimental scope is settled. If methods select the same number of training targets within each predicted class, state which targets were correct. Check the ranking within individual acquisitions before describing the pooled result. Report a reversal or a failure on normal records when it changes the engineering interpretation. Claims about diagnostic performance require independent predictions from the trained classifier. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
