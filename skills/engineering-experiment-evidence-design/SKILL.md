@@ -113,6 +113,8 @@ For every method, record implementation source, input adaptation, hyperparameter
 
 Separate the industrial challenge from the method family with [the taxonomy](../../references/industrial-ai-taxonomy.md). A preprocessing strategy used to make a comparison method accept the input is not automatically a separate comparison method. Describe its construction and declared data access: training and any separately defined validation data for source-only selection, or permitted target measurements for declared adaptation. Labels reserved for final scoring cannot select the input construction.
 
+To test whether other instruments carry information specific to the current window, compare their current readings with readings from an earlier, nonoverlapping window of the same trajectory. State the lag in time units. When the clock and availability match, keep the fitted predictor, target readings, relative sampling positions, and availability indicators fixed. Score both inputs and a common reference on the same eligible targets. Aggregate errors at the level of independent acquisitions and report which variables benefit from current readings and which still benefit from earlier readings. Evaluate any claimed diagnostic gain on independent fault records.
+
 ## 6. Design Ablations Around Contributions
 
 Give each core design claim evidence appropriate to its scope. When a component can be meaningfully intervened on, an ablation can compare:
