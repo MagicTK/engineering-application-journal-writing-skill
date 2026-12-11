@@ -97,6 +97,8 @@ Use [`assets/templates/author-handoff.md`](../../assets/templates/author-handoff
 
 For revised figures, include the current editable master and fingerprint, human approval evidence, scene/manifest/map freshness, formula LaTeX and asset/font provenance, final-size preview and comparison, editability checks, and exact export-to-TeX/PDF mapping. Mark unavailable sources and pending work; a portable Overleaf file set is not evidence of remote upload.
 
+For an online revision, select the file at its full project path before replacing it. Download the project after compilation and compare member paths and contents with the pre-edit copy. Find the revised sentence, number, or figure in the downloaded server PDF. When two rates establish a trade-off, read them together at publication size and check whether a page break or intervening float separates them.
+
 ## 8. Quality Gate
 
 - No result-dependent graphic contains invented data.

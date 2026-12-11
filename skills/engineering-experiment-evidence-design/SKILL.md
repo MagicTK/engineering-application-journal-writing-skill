@@ -194,6 +194,8 @@ Check:
 
 Flag transcription errors separately from missing experiments.
 
+When a multiclass diagnosis also triggers a normal/fault alarm, match the two models on the same test objects and training repetitions. Count normal objects called faulty and faulty objects called normal using their respective class totals. A wrong fault subtype still triggers an alarm. Report both rates and their paired directions alongside the multiclass score when the operational interpretation depends on them. Estimate uncertainty at the independent run or batch level.
+
 When a comparison table reuses published results, check both the mean and its reported spread against the source for the same method, class, and metric. If the spread alone has changed, locate the newer run record or correct that cell. For a sensitivity sweep, check a stated minimum or maximum against every tested setting, including the endpoints. When a regenerated plot carries an older seed in its file metadata, identify the checkpoint and the plotting inputs before naming the run in the paper.
 
 ## 13. Result Writing
