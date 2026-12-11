@@ -110,3 +110,5 @@ LaTeX 无报错不等于排版和科学内容通过。
 把作者认可的底图和候选图按正文实际宽度并排查看。沿一个输入追到主图和详图的对应输出，核对每条条件支路。譬如一个窗口失去类别监督后，仍可能提供实测重建目标，图中应能读出这个条件。一个完整的机制示意可以直接采用生成的位图。按缩印后对象、来源和去向的可辨度选版。同步交付 PDF 和 PNG 时，核实两个文件展示同一修订。
 
 逐图记录哪些解释性图元使用过图像生成，哪些结果图由实测数据绘制。投稿时按具体期刊当期指南处理图注与全稿说明。[Elsevier 期刊指南](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) · [IEEE 编辑手册](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Editorial-Style-Manual-for-Authors.pdf)
+
+生成的整幅位图可以直接作为方法图终稿。把作者认可的底图交给绘图工具，在提示词中指明哪一处输入、操作或输出需要改。将候选和母图按相同刊宽试排。例如，损失同时监督两个端点及其变化时，详图应显示两个端点误差和它们的差。局部补正标签即可保留已有设备、轨迹和分类区域。需要可编辑图件时，转换后再次核实科学信息和可读性。
