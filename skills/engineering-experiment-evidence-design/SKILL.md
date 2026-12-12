@@ -153,6 +153,8 @@ Match disturbances to plausible conditions:
 
 Specify severity and test conditions. A single perturbed point supports a narrow robustness observation, not robustness across a range. For generalization, a leakage-safe independent random split can assess new samples from the same population; cross-condition/site/time transfer requires the corresponding separation. Check acquisition dependence before treating random samples as independent.
 
+Separate a change in physical operating point from a change in which measurements the acquisition system requests. For the first question, hold the instrument dictionary and fault type fixed. Match intervention history and elapsed time when relevant. Compare the measured distributions, then fit at one setting and evaluate at the other using identical inputs for competing readouts. For the second question, change the specification on the same underlying windows. Record whether model weights, normalization, individual-record mixing coefficients or population estimates can change at deployment. Distinguish paired windows from independent acquisitions when interpreting either result.
+
 ## 9. Treat Interpretation As Evidence, Not Decoration
 
 Define what an interpretation artifact is expected to show:

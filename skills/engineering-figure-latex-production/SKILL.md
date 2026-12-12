@@ -55,6 +55,8 @@ During drafting and revision, [match the marks to the operation](../../reference
 
 If the model retains an unobserved interval’s duration and variable identity, trace that interval to its position in the input sequence. Use distinct symbols for the retained position and batch padding. State whether the model returns a diagnosis when the entire window has no measurements. Draw the query’s visible range from the implemented attention mask, checking whether the query can attend to itself. Label the range as permitted access. Claims about learned attention weights require measured weights.
 
+Start the architecture at the instrument or record that exposes the engineering difficulty. With different operating conditions, identify the physical setting and show which measured quantity changes. A step plot of an actuator command identifies an intervention. An empirical distribution of a sensor response at matched commands can show the between-setting difference. Label the observations, units and number of independent acquisitions. Trace one available window through the operation that responds to it. Keep data used only to describe a test population outside the prediction path. Apply the same tracing exercise to instrument clocks in multirate work, stage membership in plant-wide work, and label availability in semi-supervised work. Compare the lettering and density of motivation panels with each other and with the accepted architecture at their printed sizes.
+
 ## 4. Design For Final Print Size
 
 - Choose single or double column from information density.

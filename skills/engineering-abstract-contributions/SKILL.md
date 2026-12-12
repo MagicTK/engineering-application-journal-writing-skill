@@ -29,6 +29,8 @@ Mark training-only objectives, pretraining, prediction-time computation and test
 
 Read the relevant common checks in [mechanism-linked abstracts](../../references/abstract-and-contribution-craft.md). Its optional interface examples are separate: select a matching passage only when it helps, not the entire example catalogue for a narrow revision. Consult only the applicable entries in the [terminology decisions](../../references/terminology-decisions.md).
 
+When the opening names an industrial constraint, follow it through one measurement, one operation, and the comparison in which that operation could fail. For a shift in operating point, identify the setting that changed and a physical measurement affected. If a frozen model recomputes mixture weights from a new record, describe that computation explicitly. An abstract claiming improved transfer needs held-out-condition evidence against a same-input comparator. A study that varies only the measurement list on fixed windows supports a conclusion about acquisition specifications.
+
 ## Revise Within The Author's Scope
 
 Preserve an accepted opening and technically accurate clauses. Mark each proposed edit as factual correction, relationship clarification, redundancy removal, or optional style. Avoid rewriting settled sentences just to make the revision look substantial.
