@@ -299,3 +299,19 @@ When writing that a model preserves a signal, identify what remains unchanged an
 For an agreement suggestion, locate the subject and its finite verb before accepting a change to a word between them. In “Both sensors in the training set supplied readings,” *supplied* is the verb, and *set* names the data. If the sentence still leaves the observation unit unclear, name the instruments, runs, or windows that supplied the measurements.
 
 After revising a sentence about prior work, check both the labeling unit and the verb forms that the new wording requires. A study that labels training windows and a study that labels entire runs use different budgets even if both report the same percentage. Changing “by measuring and comparing” to “to measure and compare” changes both verbs. Reopen the grammar panel after saving the full sentence. Verify that the editor and panel are attached to the revised manuscript before treating an empty panel as a completed check.
+
+## Give the operation a precise name
+
+Use measurement for an instrument value, sample for an indexed time point, and record for an acquired sequence when those are the units in the paper. In diagrams, distinguish a sample withheld for training from an unscheduled time. A label such as “Frozen probes” identifies the objects and what happens to their parameters. “Eligibility” needs the actual conditions next to it. Keep the output of the teacher distinct from the fault assigned by the deployed student.
+
+Name the quantity that changed. Adjusting stored flow or pressure values for a classifier changes its input. A change in the plant’s operating point requires evidence from the process record. If an adjustment uses a normal period at the target condition, state how that period was identified and when it became available.
+
+Describe a metadata control by the fields it removes and retains. Withholding instrument names can leave units, roles and channel identifiers available. If a model averages token embeddings, a claim of order invariance applies to rearranging the existing tokens. Editing the original text can change the tokenization.
+
+Separate genuine corrections from invitations to save a term in a shared dictionary. Review the sentence around a formula before adding punctuation. Verify reported counts against their denominators after changing a singular or plural noun. A glossary invitation is no reason to submit a term from a private manuscript.
+
+## Check technical language against the compiled page
+
+Use process measurements for recorded physical quantities, class scores for the values being compared, and scoring rule for the operation that produces a ranking. Use the same terms in the method, captions, diagram labels, and table headings. A time window, a physical run, and an operating condition describe different objects.
+
+When checking an editor suggestion, read the source and the rendered sentence. Preserve equation alignment and the closing braces of section labels. Treat optional glossary entries separately from corrections. After changing prose, reopen the checker on the edited file and verify the remaining suggestions. An empty or partially loaded panel does not establish a clean review.

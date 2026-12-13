@@ -205,3 +205,15 @@ The architecture is ready only when:
 ## Cross-check with the manuscript
 
 End the motivation with the objects defined next. Follow the last sentence of each section into the first claim of the next, then verify the conclusion against the opening claim. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+## Test what an extra time scale can change
+
+For a gap in a sensor record, identify the observations available by the decision time. Describe which candidate trajectories the short interval admits. If a long-history estimate selects one of those trajectories, check whether the predicted class is already identical across the whole set. When it is, improving that estimate can change reconstruction error without changing the decision. Evaluate the estimate on unresolved windows separately. To restrict the set with a longer history, provide an independent justification for the restriction and test how often it excludes the measured trajectory.
+
+A useful control keeps the endpoints, rate limits, and prediction time fixed. Compare the local estimate, a fixed longer window, a history chosen using only earlier observations, and a mismatched-history control. Report which faults change rank and how many errors each correction introduces. Keep an extra branch only for the claim it can support.
+
+## When another measurement can improve a diagnosis
+
+Start with the last instant at which the target and the reference were observed together. At a common decision time, compare a reference that varies over the missing interval with one that supplies only its mean. Reversing the reference values within that interval preserves their distribution and tests their temporal alignment. Use this comparison only when the full interval is already visible. At an earlier decision time, restrict every rule to the available prefix. Identify when the reference is unavailable and what the classifier receives then.
+
+For a basis fitted to partial observations, distinguish unique recovery in exact arithmetic from stability under measurement noise. Check rank and the smallest retained singular value on the rows that reach the model. Trace what is passed to the classifier when no component qualifies. A branch that never activates in a test condition cannot explain a gain there.

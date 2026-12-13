@@ -128,6 +128,8 @@ Avoid arbitrary combinations that cannot be interpreted. A coupled component may
 
 For a mechanism comparison, name the operation replaced, the components held fixed and the parameters refitted. If the replacement also changes model capacity, the measured difference applies to the full replacement. A different architecture evaluated on the same inputs answers which complete predictor performed better under those conditions. Record when its design was specified and its implementation fixed relative to disclosure of the first test results. For a design implemented after those results became known, state how its checkpoint was selected and whether the same test set was reused.
 
+To isolate the effect of an adaptation procedure, match the labeled units and the target information available at each stage. Report optimizer updates and window draws per update separately. Equal update counts can hide different sample budgets. Even with identical draws, check whether corresponding layers started with the same weights. Call early and final models checkpoints of one fit only when the training history connects them.
+
 ## 7. Use Sensitivity Selectively
 
 Analyze only parameters central to the scientific mechanism or practical operation:
@@ -298,11 +300,15 @@ When reporting an expected proportion under a sampler, identify the training sta
 
 For a perturbation at the input of a frozen model, trace the same observations through the comparison method's own preprocessing. A diagnostic control can bypass that step. Name the control in its caption and give the full comparator its own result. A change at the embedding establishes sensitivity at that layer. Assess any claimed benefit to the final prediction on matched held-out cases.
 
+To test sensitivity to sample order, reverse the selected values at their original observation times. Reversing whole time–value pairs and then sorting by distinct timestamps restores the original sequence. Keep the mask, other variables and normalization constants fixed. Count windows in which the values actually change. If a sample enters several branches, identify any disabled features or flags by variable and trace which paths still receive the reordered values. Shifting the sampling phase can select different measurements.
+
 For known-class diagnosis with several reference conditions, check which classes are present across all fitting acquisitions and which conditions cover every class on their own. An absolute classifier can serve a task with full class coverage across acquisitions even if no single condition supplies a complete reference. If only one reference qualifies, its normalized weight is one for every query. Such a transfer can test adding a reference score. Testing reference choice requires more than one eligible alternative.
 
 When comparing a nonlinear window transformation with averaging first, state where the mean is taken and what receives equal weight. Averaging within each acquisition before transforming can produce a different answer from transforming the grand mean. Report the change in the transformed statistic in its own units. Interpreting the difference as within-acquisition variance requires a variance decomposition valid for that transformation.
 
 When a comparison subsamples a periodic acquisition schedule, count the window-start phases that the chosen stride actually tests. A stride divisible by every sampling period can give thousands of test windows at a single phase. Score each comparator on the same window identifiers, training allocation, and optimization seed before comparing their errors. Report repeated-fit results on the full test grid separately. If normal-state recall collapses, use the already fitted classifiers to check whether the error is present on the training trajectories as well. Identify any exact training windows reused in this diagnostic.
+
+For windows replayed on training trajectories, separate exact draws from partial overlap. Match observations by trajectory, time and variable. Take the union across training draws before reporting the fraction of distinct observed positions covered. Check separately which trajectories contributed to normalization. A window never drawn in full can still share nearly all its observations with training.
 
 In semisupervised diagnosis, distinguish a change to the auxiliary objective from a change in access to unlabeled records. To attribute a gain to those records, fix the labeled allocation, architecture, objectives, model-selection protocol and held-out evaluation. Fit with and without the extra unlabeled examples. Where only a predictor or loss has been removed, attribute the comparison to that intervention and identify the data-access question that remains open.
 
@@ -313,3 +319,21 @@ If access to extra training records changes which cases reach a fallback branch,
 For a model trained on complete and partially observed views, identify the fitting records and views used to normalize each descriptor. A coverage fraction can be constant in the original windows and variable after artificial masking. Measure its numerical range before and after scaling on permitted fitting windows. To isolate an unstable scale, keep the center, examples, masks and initial weights fixed and compare the resulting input and output ranges. Report this as a preprocessing check. Diagnostic performance requires trained models evaluated on held-out acquisitions.
 
 When a predictor learns from both measurement values and an acquisition schedule, fit a separate timing-and-availability control on the same fitting records. Select its penalty on the same grouped folds and compare both frozen predictors against a fitting-only mean on identical validation targets. Report each variable’s error in its own units before summarizing relative reductions. To distinguish tracking a trajectory from estimating its mean level, center each model’s residuals within that trajectory and compare the remaining squared errors. Evaluate any claimed diagnostic benefit on independent labeled queries.
+
+## Identify the clock and the unit that carries a label
+
+For consecutive production records, verify whether adjacent rows represent adjacent products, retained positions after sampling, or elapsed time. Describe an imposed sampling schedule by its variable groups, periods, phase convention, and origin. Keep it separate from the instrument schedule. Record the label owner of each window and the last observation available to the classifier. Check the underlying record identifiers for overlap between support and evaluation windows.
+
+Count independent units, decisions, and repeated fits separately. With a fixed set of test episodes, report changes among correct identification, a wrong fault class, and a missed fault. On normal episodes, distinguish the first eligible decision from any alarm during the entire observation period.
+
+## Separate screening, ranking, and student performance
+
+For a teacher trained on process records, log the class proposed on the original input, the class supported by the reduced measurements, and the class assigned by the trained student separately. Identify the denominator of each comparison. Match the number selected within each predicted class. If pooled results and individual runs disagree, repeat the matching within run and predicted class, retaining the original comparison. A predicted-class quota cannot guarantee coverage of the true normal state.
+
+Hold eligibility fixed before comparing ranking rules. Compare confidence alone, confidence after the common screening step, the unnormalized margin, and the proposed relative margin. Count the shared and exclusive selections, then check the errors in the exchanged windows. Recompute the difference leaving one predicted class out at a time. Mark analyses prompted by observed outcomes as exploratory. A comparison of fixed teacher predictions does not establish how a newly trained student would perform.
+
+## Evaluate the timing of fault decisions
+
+Separate the interval before an intervention from the interval when it is active. Count false alarms before onset, any alarm during the intervention, and correct identification of the fault during the intervention. Keep the same windows across scoring rules. A change from one incorrect fault label to the normal state removes an alarm while leaving the number correctly classified unchanged.
+
+Set the decision clock independently of the intervention. Define how to handle a window crossing onset, the number of consecutive predictions required for confirmation, and how to treat an event that ends without confirmation. Report the first qualifying sequence and whether that same alarm was already active or had ceased before onset. Compare rules within each fitted model and each recording. Multiple fits of one trial do not provide multiple physical interventions.

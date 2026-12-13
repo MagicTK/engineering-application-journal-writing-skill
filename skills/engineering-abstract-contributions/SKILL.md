@@ -66,3 +66,9 @@ Map only necessary body synchronization: Introduction method paragraph and contr
 ## Cross-check with the manuscript
 
 For each contribution, identify the problem condition, the operation that changes the decision, and the comparison that could challenge it. Re-read the abstract after the experimental scope is settled. If methods select the same number of training targets within each predicted class, state which targets were correct. Check the ranking within individual acquisitions before describing the pooled result. Report a reversal or a failure on normal records when it changes the engineering interpretation. Claims about diagnostic performance require independent predictions from the trained classifier. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+## Explain why two restrictions interact
+
+Start with the production task and identify the observation that a conventional approach depends on. Show which part of that evidence becomes scarce or unreliable under the second restriction. For example, interpolation can align sensor series, but more windows from a single fault episode cannot establish that a relation between fast and slow variables recurs across episodes. Distinguish scarce labels from a lack of measurements. Avoid declaring interpolation impossible on the strength of a label shortage.
+
+Use the same reasoning in the introduction and motivation. Remove the second restriction from the draft. If every sentence still applies, identify the missing link or narrow the claim. Carry the resulting question into the evaluation by varying the restriction while keeping the diagnostic decision and comparison inputs fixed.

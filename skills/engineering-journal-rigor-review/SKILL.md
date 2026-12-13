@@ -248,3 +248,27 @@ For a full manuscript, use [Revise the engineering argument and its evidence](..
 ## Cross-check with the manuscript
 
 Ask a reader to identify the inputs, operation and consumer from the printed framework and detail figures; verify their answer against the method and the evidence. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
+
+## Check Changes in Classification and Intervention Timing
+
+For paired windows with one true class and one prediction per method, verify that corrections, new errors and switches between wrong labels sum to all changed decisions. Corrections minus new errors must equal the change in the number correct. For a transition out of a specific error, use windows with that true class and starting prediction as the denominator. Count abstentions separately.
+
+For adjustments to flow and pressure, verify the starting input for each contrast on the same windows and fitted model. Compare the joint adjustment with the original input for the total change, and with the flow-only adjustment for the additional change from adjusting pressure. To assess pressure adjustment alone, compare it directly with the original input while leaving flow unchanged. Recount transitions from each starting prediction.
+
+## Match each check to the version it covers
+
+Compare the manuscript, included files, figures, and bibliography against the versions named in the review and publication records. A later author edit can explain a difference between a local copy and a server proof. Preserve that edit and repeat the checks it affects. Verify the printed references as well as the entries actually cited.
+
+Keep distinct records for independent scientific review, source retrieval, server compilation, and language review. A language panel that does not load leaves the review pending. Record the source version, visible suggestions, items actually read, decisions, and remaining issues after reopening the panel.
+
+## Audit the cases supporting the main result
+
+Count unique trajectories as well as windows and runs. Check how much of the apparent evidence comes from repeated constant segments. Report the largest contributing class and repeat the comparison without it. Preserve the sign of any reversal. A zero count of accepted normal windows leaves conditional accuracy for normal windows undefined. Report coverage and count the excluded windows explicitly.
+
+When two rules give the same total, compare their selections by identity. If they exchange examples, report their outcomes. A numerical equivalence check against an exact solver tests the calculation. Evidence for industrial decisions requires separate comparisons on appropriate held-out records.
+
+## Check the limits of a score correction
+
+For a bounded change to class scores, ask whether the recorded class can tie for first place under the global bound, then under the bound for that window. Compare with the actual direction and predicted class. A small gap between the two leading scores says little about a third class. Use true labels for retrospective checks only.
+
+Compare a fixed correction estimated on training records with a window-specific correction on the same classifier. Name the baseline in each sentence that reports a change. Identify whether any gain arose before the fault. With only one source condition, explicitly check which losses require pairs of source conditions and whether those losses were active.
