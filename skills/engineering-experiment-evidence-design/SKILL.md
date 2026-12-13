@@ -345,3 +345,11 @@ For a retrospective comparison, list the runs used to fit each model, estimate i
 When performance may change over the course of a disturbance, define the early and late windows before scoring. Match their sampling phases and use the same elapsed times for normal records. Report the paired difference at each time and its direction in each training allocation. Keep both windows and all predictions from the same independent run together when resampling. Count fitted models, decisions, and independent runs separately.
 
 For a fault that the model identifies more often, measure how often it also assigns that label during normal operation. On the same windows, distinguish a missed fault from a fault assigned to the wrong class. A method can reduce missed alarms and still give the operator the wrong diagnosis more often.
+
+## Separate changes in classifier fitting from changes in the test input
+
+When a label belongs to the last product in a sequence, compare its measurements with those of an earlier product at the same sampling phase. Keep the window summary, feature dimension, labeled products and test set fixed. Check whether the summary already includes the last product.
+
+If the features have the same meaning and scale at both positions, fit a classifier for each position. Evaluate each classifier with both inputs. Give the four scores for each allocation of labels. Compare inputs within each fitted classifier before comparing the two refitted systems.
+
+A large difference between the refitted systems can coexist with little change when the test input alone moves. Report which normal products and which defect classes account for the difference. State how many distinct products supplied labels across repeated allocations.

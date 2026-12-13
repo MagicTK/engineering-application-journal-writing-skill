@@ -280,3 +280,11 @@ Ask which fields the intervention changed and which identifiers still reveal the
 For the same frozen model and measurements, count changes in class probabilities, changes in the predicted class, and corrections of earlier errors separately. Check whether new false alarms offset genuine corrections. A probability shift alone does not establish a diagnostic benefit. If a comparison requires refitting, report its training data, initialization, and trainable capacity separately.
 
 When the same fault code denotes different events in two case studies, inspect the typeset pages at publication width. Identify the process and fault in the first sentence after a page break and in any table caption that could be read alongside the other case.
+
+## Check whether improved reconstruction prevents diagnostic errors
+
+Compare the decision rules at a common threshold and again at matched coverage. In the first comparison, count additional decisions and their errors. In the second, match the number of decisions within each fold and identify the cases that entered or left the selected set.
+
+State when the ranking and tie rules were chosen. If either method falls short of the planned coverage, report the achieved coverage and leave error at the planned level unestimated. With no accepted normal cases, the conditional false alarm rate is undefined.
+
+For a classifier that must assign every case, count corrected errors and new errors on the same windows. Among the new errors, count those for which reconstruction improved. Trace their true and predicted classes before recommending a longer history or a stricter constraint.
