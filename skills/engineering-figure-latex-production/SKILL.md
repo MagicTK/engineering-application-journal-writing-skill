@@ -147,6 +147,8 @@ A complete generated bitmap can serve as the final method figure. Supply the acc
 
 ## Draw only the information available at each step
 
+The [six drawing examples](../../assets/figure-components/process-operators.md) show how to mark sampling times, distinguish a training mask from the sampling schedule, and trace each input to the decision. Use only the examples that describe the actual method.
+
 In a model input, a hidden sample with a known time belongs on the time axis or in a separate availability row. A hollow point at its true amplitude still reveals the hidden value. Show that amplitude in a separate training target or evaluation panel when it is needed. Check that a masked sample, an unscheduled position, and a late measurement are distinguishable whenever they lead to different operations.
 
 Follow the same quantity through the motivation, overview, and detail panels. At printed width, check the time origin, available values, variable order, mask, and inputs to each merge. Keep one shared label when all branches have the same weight and retain all contributing arrows.
