@@ -337,3 +337,11 @@ Hold eligibility fixed before comparing ranking rules. Compare confidence alone,
 Separate the interval before an intervention from the interval when it is active. Count false alarms before onset, any alarm during the intervention, and correct identification of the fault during the intervention. Keep the same windows across scoring rules. A change from one incorrect fault label to the normal state removes an alarm while leaving the number correctly classified unchanged.
 
 Set the decision clock independently of the intervention. Define how to handle a window crossing onset, the number of consecutive predictions required for confirmation, and how to treat an event that ends without confirmation. Report the first qualifying sequence and whether that same alarm was already active or had ceased before onset. Compare rules within each fitted model and each recording. Multiple fits of one trial do not provide multiple physical interventions.
+
+## Compare fitted models on a common set of runs
+
+For a retrospective comparison, list the runs used to fit each model, estimate its normalization statistics, select its settings, or choose its checkpoint. Exclude the union of those runs from the common evaluation pool. State which other analyses have used the remaining records. A run excluded from a particular fit may already have informed another baseline or a choice of fault class. Keep this analysis separate from the planned test.
+
+When performance may change over the course of a disturbance, define the early and late windows before scoring. Match their sampling phases and use the same elapsed times for normal records. Report the paired difference at each time and its direction in each training allocation. Keep both windows and all predictions from the same independent run together when resampling. Count fitted models, decisions, and independent runs separately.
+
+For a fault that the model identifies more often, measure how often it also assigns that label during normal operation. On the same windows, distinguish a missed fault from a fault assigned to the wrong class. A method can reduce missed alarms and still give the operator the wrong diagnosis more often.

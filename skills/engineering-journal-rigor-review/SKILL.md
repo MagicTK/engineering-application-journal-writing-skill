@@ -272,3 +272,11 @@ When two rules give the same total, compare their selections by identity. If the
 For a bounded change to class scores, ask whether the recorded class can tie for first place under the global bound, then under the bound for that window. Compare with the actual direction and predicted class. A small gap between the two leading scores says little about a third class. Use true labels for retrospective checks only.
 
 Compare a fixed correction estimated on training records with a window-specific correction on the same classifier. Name the baseline in each sentence that reports a change. Identify whether any gain arose before the fault. With only one source condition, explicitly check which losses require pairs of source conditions and whether those losses were active.
+
+## Check what a change in input descriptions can establish
+
+Ask which fields the intervention changed and which identifiers still reveal the variable. Permuting entire instrument descriptions may change names, units, and roles together. Compare this intervention with a targeted exchange between instruments with the same units and roles. Verify the actual tokens and check whether the model still receives a channel identifier.
+
+For the same frozen model and measurements, count changes in class probabilities, changes in the predicted class, and corrections of earlier errors separately. Check whether new false alarms offset genuine corrections. A probability shift alone does not establish a diagnostic benefit. If a comparison requires refitting, report its training data, initialization, and trainable capacity separately.
+
+When the same fault code denotes different events in two case studies, inspect the typeset pages at publication width. Identify the process and fault in the first sentence after a page break and in any table caption that could be read alongside the other case.
