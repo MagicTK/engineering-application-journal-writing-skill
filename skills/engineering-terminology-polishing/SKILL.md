@@ -5,6 +5,8 @@ description: Polish English or Chinese engineering-application journal prose whi
 
 # Engineering Terminology And Polishing
 
+Trace one engineering decision across the terms, equations, figures and experimental records. Check [sentence roles and transitions](../../references/section-patterns.md) and review [actions and objects](../../references/verb-object-choices.md) with the [phrase index](../../references/phrase-coverage.md).
+
 [中文执行版](../../skills-zh/engineering-terminology-polishing-zh/SKILL.md)
 
 Suite version: `4.5.1`
