@@ -9,6 +9,8 @@ description: Convert an industrial problem, partial method idea, dataset, or eng
 
 Suite version: `4.5.1`
 
+Use the [industrial examples](../../references/industrial-argument-routes.md) to identify a comparison that can separate the proposed mechanism from a change in available information. Carry it into the [case studies](../../references/from-method-to-findings.md).
+
 ## Mission
 
 Construct one coherent paper before optimizing prose:
@@ -217,3 +219,9 @@ A useful control keeps the endpoints, rate limits, and prediction time fixed. Co
 Start with the last instant at which the target and the reference were observed together. At a common decision time, compare a reference that varies over the missing interval with one that supplies only its mean. Reversing the reference values within that interval preserves their distribution and tests their temporal alignment. Use this comparison only when the full interval is already visible. At an earlier decision time, restrict every rule to the available prefix. Identify when the reference is unavailable and what the classifier receives then.
 
 For a basis fitted to partial observations, distinguish unique recovery in exact arithmetic from stability under measurement noise. Check rank and the smallest retained singular value on the rows that reach the model. Trace what is passed to the classifier when no component qualifies. A branch that never activates in a test condition cannot explain a gain there.
+
+## Separate resolution from access to history
+
+A longer block inside a fixed window changes the resolution of a summary. Access to earlier observations changes the available information. Matching the phase of an earlier cycle adds an alignment assumption. Compare these changes separately. If the signal is interrupted, derive boundaries only from information available at the decision time. Explain the behavior with no identifiable cycle or no usable history.
+
+For a mixture of two estimates, identify what is fixed as the weight varies. If the score differences are affine on the segment and the tie order is fixed, equal endpoint classes imply an unchanged class throughout the segment. Check whether the actual transformation meets those conditions before using this argument. Normalization, a moving gate or a nonlinear head can invalidate it.
