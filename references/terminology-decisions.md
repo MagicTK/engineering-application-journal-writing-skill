@@ -4,6 +4,8 @@ Use this alongside the [terminology bank](engineering-application-terminology-ba
 
 ## Decision Procedure
 
+For multimodal studies, consult the [task map and writing examples](multimodal-learning.md) and [bilingual terminology table](multimodal-terms.md). Identify the input that disappeared, the time interval, the available supervision and the independent sample budget.
+
 1. Identify the referent: physical quantity, acquired observation, sample, latent feature, condition, learned state, or model operation.
 2. Inspect the sentence, the definition/equation, and its recipient. Do not infer an operation from a module name alone.
 3. Check comparable published contexts. Search exact phrases and inflections, excluding references and quoted titles; inspect whether a match is a noun, verb or citation.

@@ -329,6 +329,12 @@ For adaptive models, state **what triggers which update, using what available in
 
 ## 4. Multisource, Multimodal, Or Cross-Modal Industrial Evidence
 
+[Multimodal learning and missing observations · 多模态学习专题](multimodal-learning.md) · [English–Chinese terms and examples · 中英术语表](multimodal-terms.md)
+
+Separate the information available at a decision from the annotation supporting it and the number of independent training examples. The topic covers weak supervision, few-shot designs, absent inputs and gaps within a stream.
+
+先核对采集、到达、配对与标注，再区分整路缺失、窗内中断和观测退化。
+
 First resolve what source denotes: operating-domain datasets, separately
 acquired input streams or derived views. For domain-transfer questions use
 Section 3; for actual acquisition/representation interactions use this section,
