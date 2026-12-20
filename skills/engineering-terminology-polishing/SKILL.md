@@ -9,6 +9,12 @@ description: Polish English or Chinese engineering-application journal prose whi
 
 Suite version: `4.5.1`
 
+Use the [process wording guide](../../references/process-wording-guide.md) and [local phrase check](../../scripts/check_phrase_contexts.py) to compare the verb and its object in engineering and method papers separately. Inspect the original pages and the next sentence before revising.
+
+For each recurring term, identify the measurement, action, and decision in the [terminology examples](../../references/engineering-revision-pass.md). Distinguish features from their source coefficients and a descriptive label from an established method name.
+
+Before delivery, [explain why the method fits the process](../../references/engineering-revision-pass.md#explain-why-the-method-fits-the-process). Check repeated openings across paragraphs. State the engineering observation or claim before directing the reader to a figure. Avoid figure-led openings in body paragraphs.
+
 ## Mission
 
 Improve precision, readability, and engineering register without changing the science.
@@ -175,6 +181,14 @@ Check six functions:
 
 The first sentence should connect context and difficulty without becoming overloaded. Remove implementation transitions that add no scientific relationship. Close on the actual evaluation and its supported conclusion; use a benchmark/production pair only when both exist. Keep this concise without inventing another case or turning it into a leaderboard summary.
 
+### Match words to process quantities
+
+- Distinguish the process variable (pressure), its measurement (the value at an instant), process data (a collection of records), and a feature extracted from those records. State which object varies. A pressure may rise, a controller may increase coolant flow, operating conditions may change, and the importance of a measurement may vary with the load. Replacing `change` with `vary` everywhere does not specify the relationship.
+- Similar temporal patterns, correlation, equality of distributions and independence are distinct claims. If grouping compares learned features with reference vectors, describe that comparison. Do not infer a test of equality of distributions, a hard partition or a physical connection. Verify whether a time difference affects membership, describes a group after weighting, or enters only the next operation.
+- Use wording such as `short-term fluctuations and longer-term trends` when both scales are represented. Low-frequency information alone does not identify a periodic cycle. Do not imply an individual trajectory for a single measurement. Explain why the record is divided in time before referring to a patch or segment. Retain exact mathematical terms where defined. Check the target paper's notation for technical operations such as `1-D convolution`.
+- In the abstract, introduce an engineering use for a representation before a computational label. In Methods, match the names for variables, features, scores and weights to the equations and figure labels. A word found in a journal is evidence of usage in that context, not proof of technical equivalence.
+- If the author requests an initial draft using only the supplied brief, use plain descriptions of the operation. Flag any missing terminology checks in the review note. Corpus calibration is required for recommending a term as established usage, not a precondition for that preliminary draft.
+
 ## 9. Introduction And Related Work Polish
 
 - Keep the industrial object visible after the opening paragraph.
@@ -300,9 +314,17 @@ For an agreement suggestion, locate the subject and its finite verb before accep
 
 After revising a sentence about prior work, check both the labeling unit and the verb forms that the new wording requires. A study that labels training windows and a study that labels entire runs use different budgets even if both report the same percentage. Changing “by measuring and comparing” to “to measure and compare” changes both verbs. Reopen the grammar panel after saving the full sentence. Verify that the editor and panel are attached to the revised manuscript before treating an empty panel as a completed check.
 
+## Check the function of a label and the grammar of its sentence
+
+Ask what the box consumes and returns. Replace a vague “readout” with “within-unit averaging” when the output is a group mean, or “fault classification” when the output is a class. A held-out run belongs to the data split. In a diagram, “Diagnose a New Window” tells the reader what is done with that run. Preserve an established term when it identifies the actual operation.
+
+Write “each of the five runs” for a specified set and “each run” for a general rule. A comma often separates an introductory clause from the main clause. Use a comma before *and* when it connects two independent clauses that need separation. A shared subject with two verbs normally takes no such comma. For example, “The model estimates the flow and predicts the fault class.” Hyphenate a compound before a noun when it prevents a misreading. Check the scope of both adjectives and quantities.
+
+Review suggestions on the saved revision file by file. Reopen the editor panel when it fails to load. Record corrections, dismissed changes with reasons, and items that were unavailable. Protect official institutional names, mathematical case, operators, and model names. Expand an abbreviation on first use in each independently read text and use it consistently afterward. Reread the corrected sentence with the preceding sentence and the next paragraph.
+
 ## Give the operation a precise name
 
-Use measurement for an instrument value, sample for an indexed time point, and record for an acquired sequence when those are the units in the paper. In diagrams, distinguish a sample withheld for training from an unscheduled time. A label such as “Frozen probes” identifies the objects and what happens to their parameters. “Eligibility” needs the actual conditions next to it. Keep the output of the teacher distinct from the fault assigned by the deployed student.
+Use measurement for an instrument value, sample for an indexed time point, and record for an acquired sequence when those are the units in the paper. In diagrams, distinguish a sample withheld for training from an unscheduled time. If auxiliary classifiers assess the fault class proposed by a teacher, explain their function before specifying when their parameters are frozen. “Eligibility” needs the actual conditions next to it. Keep the output of the teacher distinct from the fault assigned by the deployed student.
 
 Name the quantity that changed. Adjusting stored flow or pressure values for a classifier changes its input. A change in the plant’s operating point requires evidence from the process record. If an adjustment uses a normal period at the target condition, state how that period was identified and when it became available.
 
@@ -315,3 +337,15 @@ Separate genuine corrections from invitations to save a term in a shared diction
 Use process measurements for recorded physical quantities, class scores for the values being compared, and scoring rule for the operation that produces a ranking. Use the same terms in the method, captions, diagram labels, and table headings. A time window, a physical run, and an operating condition describe different objects.
 
 When checking an editor suggestion, read the source and the rendered sentence. Preserve equation alignment and the closing braces of section labels. Treat optional glossary entries separately from corrections. After changing prose, reopen the checker on the edited file and verify the remaining suggestions. An empty or partially loaded panel does not establish a clean review.
+
+## Verify names from variables to modules
+
+Inspect the governing equation before retaining donor, probe, view or readout. Preserve established technical usage. Check first definitions against the abstract, contributions, algorithm, figures, tables and supplement.
+
+[Five checks and the cross-rate attention example](../../references/operation-names.md)
+
+## Resolve ambiguity before a grammar edit
+
+Ask what would change if the disputed noun were replaced by its definition. A new run can repeat the same operating point. A new operating point requires a changed setting. A fold partitions records, while a rate group partitions measurements by sampling period. Choose the expression supported by the selection rule. In diagrams replace a vague plural with the actual source and output, such as two classifiers and their class scores.
+
+Check the rendered clause around each display. A dependent clause defining a symbol can continue after a comma. A new independent claim starts a new sentence. Preserve the distinction between a subscripted metric and an identically spelled fault code. If the author permits only a browser extension, use it on the approved editor surface. Keep shared workspaces, personal dictionaries and other authors' documents untouched. Record an unavailable check as pending.
