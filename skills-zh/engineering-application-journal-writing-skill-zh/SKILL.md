@@ -9,6 +9,14 @@ description: 数据驱动工业智能与工程应用期刊论文写作总控 Ski
 
 套件版本：`4.5.1`
 
+一篇稿件涉及两个约束时，先选[工业问题的论证顺序](../../references/industrial-argument-routes_CN.md)，说明第二个约束怎样改变判断。对照同题论文检查[过程用语](../../references/process-wording-guide_CN.md)，有争议的搭配可用[本地词组检索](../../scripts/check_phrase_contexts.py)定位。顺着同一操作核查[公式、图的首引、案例和结论](../../references/from-method-to-findings_CN.md)。
+
+逐章修订时按[同题对读与工程决策](../../references/engineering-revision-pass_CN.md)执行。保留作者论证次序，找出已有解释及其局限，顺着一个过程量检查摘要、方法、流程图与结论。需逐句审定时用[对读表](../../assets/templates/sentence-review.md)记录。
+
+交付前按[从工艺现象写到方法选择](../../references/engineering-revision-pass_CN.md#从工艺现象写到方法选择)复查。说明为何要用这类方法以及为何适合当前工艺。逐段检查重复起句，先给出观察或判断再引图，正文段首不用图号或“如图所示”引导。
+
+如有可读源码，按[段首与上下段复查](../../references/engineering-revision-pass_CN.md#按稿件核对段落顺序)定位反复起句、图号开段和提前出现的案例名。回到前后段核实论证和证据。
+
 ## 一、任务目标
 
 围绕下面的可追溯链条组织论文：
@@ -50,6 +58,8 @@ description: 数据驱动工业智能与工程应用期刊论文写作总控 Ski
 识别当前请求属于：讨论、论文架构、正文修改、实验与证据设计、图表/LaTeX 生产、严谨性审稿，还是终稿交接。用户明确要求直接修改时，应完成修改和验证；只有在任务定义、创新点、方法含义、证据范围或受保护排版可能改变时才先讨论。
 
 初稿规划和整体修订都从[范文逐段对读](../../references/argument-and-prose-craft.md#published-paragraph-review)提炼论证顺序。先界定研究对象与决策，再判断哪些条件属于通用方法、哪些细节只属于举例或案例。写完后按同一问题检查全文，包括作者尚未指出的段落。
+
+工程摘要以作者的论证顺序为准。先交代生产过程中的量，再引入由这些量构造的对象。引言末段和贡献要讲清同一项关键设计，摘要末尾交代案例与证据实际支持的发现。参见[逐句与实证核对](../../references/abstract-and-contribution-craft_CN.md)。
 
 摘要、贡献及正文关联使用[摘要与贡献](../engineering-abstract-contributions-zh/SKILL.md)和最小同步清单；获准训练或重跑时使用[实验自动化](../engineering-experiment-automation-zh/SKILL.md)，仅写作不授权执行。争议术语按[场景决策](../../references/terminology-decisions_CN.md)和[已发表证据](../../references/published-evidence.md)核对，不套用全局禁词表。
 
@@ -149,3 +159,9 @@ description: 数据驱动工业智能与工程应用期刊论文写作总控 Ski
 ## 整篇修订的分工
 
 整篇修订时按[改稿职责与主子图核验](../../references/manuscript-coherence-and-comparative-visuals_CN.md)分配源文件编辑责任，将摘要和贡献与证据对应，并在刊宽下检查框架图和详图。
+
+## 核查从变量到模块的名称
+
+每篇在确定方法前和交稿前各执行一次。把变量、动作、运算、子模块和模块的判断写入同一份逐稿记录，标清保留、改写、需验证三种决定。
+
+[五层核查与跨速率注意力示例](../../references/operation-names_CN.md)
