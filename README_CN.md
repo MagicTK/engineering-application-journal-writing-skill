@@ -1,5 +1,7 @@
 # Engineering Application Journal Writing Skill
 
+从工程决策出发，检查术语、公式、图与实验记录能否互相印证。用[分节句式与衔接](references/section-patterns_CN.md)回查论证，用[动作与对象](references/verb-object-choices_CN.md)和[词项覆盖表](references/phrase-coverage.md)复核措辞。
+
 [English](README.md) | [安装](#安装) | [写作示例](#一个简短的写作示例) | [中文总控](skills-zh/engineering-application-journal-writing-skill-zh/SKILL.md) | [摘要与贡献](skills-zh/engineering-abstract-contributions-zh/SKILL.md) | [术语决策](references/terminology-decisions_CN.md) | [评估说明](evals/README.md)
 
 [只有部分真值时，论文还能验证什么？](references/when-the-reference-is-missing.md) 从引言段末到实验结论，对照缺测、告警、未知故障和根因四类问题。
@@ -167,7 +169,7 @@ python3 scripts/install_suite.py --copy
 
 ## 文件怎样组织
 
-当前分支包含 **28 个 Skill 入口 Markdown、45 份专题参考 Markdown、15 份工作模板 Markdown**。英文和中文入口合计为 14 对，不是 28 套不同方法。参考资料按任务加载，不会要求每次把整个库读完。
+当前分支包含 **28 个 Skill 入口 Markdown、50 份专题参考 Markdown、15 份工作模板 Markdown**。英文和中文入口合计为 14 对，不是 28 套不同方法。参考资料按任务加载，不会要求每次把整个库读完。
 
 - [核对引言、摘要和贡献](references/engineering-revision-pass_CN.md)。先查工艺判断的依据，再读相邻段落。用[对读模板](assets/templates/sentence-review.md)记录旧稿问题、当前措辞和待核证据。
 - [变量与模块命名](references/operation-names_CN.md)说明哪些运算适合称为跨速率注意力。
