@@ -9,6 +9,12 @@ description: Plan, create, revise, and verify scientific figures, tables, LaTeX 
 
 Suite version: `4.5.1`
 
+Use the [worked example and figure-order checks](../../references/from-method-to-findings.md). Trace each declaration to its compiled number, first substantive mention, corresponding section and actual page. Introduce a motivation diagram with the problem and the architecture with the methodology overview. Check whether a compact detail panel resolves an ambiguity.
+
+For pseudocode and method diagrams, use the [algorithm example](../../references/engineering-revision-pass.md). State the available inputs and valid outputs, distinguish training from prediction, and retain the condition or update that changes the result. Pair a short action with a variable. Reference long equations by label. Check the printed decision branches, step references and title alignment.
+
+Before delivery, [explain why the method fits the process](../../references/engineering-revision-pass.md#explain-why-the-method-fits-the-process). Check repeated openings across paragraphs. State the engineering observation or claim before directing the reader to a figure. Avoid figure-led openings in body paragraphs.
+
 ## Mission
 
 Produce editable scientific artifacts whose visual structure matches the paper's engineering argument and whose layout remains stable under revision.
@@ -152,3 +158,9 @@ The [six drawing examples](../../assets/figure-components/process-operators.md) 
 In a model input, a hidden sample with a known time belongs on the time axis or in a separate availability row. A hollow point at its true amplitude still reveals the hidden value. Show that amplitude in a separate training target or evaluation panel when it is needed. Check that a masked sample, an unscheduled position, and a late measurement are distinguishable whenever they lead to different operations.
 
 Follow the same quantity through the motivation, overview, and detail panels. At printed width, check the time origin, available values, variable order, mask, and inputs to each merge. Keep one shared label when all branches have the same weight and retain all contributing arrows.
+
+## Audit a figure family at publication width
+
+Use the same clock, variable colors and symbols for a physical example in the motivation, method and detail figures. Keep one meaning per symbol. With a hand-lettered style, use plain light fills, dark regular labels and even strokes. If a panel needs several equally weighted inputs, keep every path and mark the common coefficient once. Draw the diagnostic output explicitly. Give an auxiliary drawing a distinct job such as explaining aggregation order or a condition on the scores.
+
+For a worked example of a measurement that changes status during processing, see [measurement states](../../assets/figure-components/measurement-states.md). In the compiled PDF, verify that indistinguishable blank cells have not replaced distinct measurement states.
