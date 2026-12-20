@@ -5,6 +5,8 @@ description: 数据驱动工业智能与工程应用期刊论文写作总控 Ski
 
 # 工程应用期刊论文写作总控
 
+从工程决策出发，检查术语、公式、图与实验记录能否互相印证。用[分节句式与衔接](../../references/section-patterns_CN.md)回查论证，用[动作与对象](../../references/verb-object-choices_CN.md)和[词项覆盖表](../../references/phrase-coverage.md)复核措辞。
+
 [English](../../SKILL.md)
 
 套件版本：`4.5.1`
