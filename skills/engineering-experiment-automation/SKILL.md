@@ -44,3 +44,7 @@ Update result-dependent prose and captions only within the user's editing author
 Return completed/planned/failed runs, reproducible configuration, verified numerical checks, remaining evidence questions and exact output locations. Separate scientific validation from successful execution, compilation and visual inspection. Report acceptance readiness as a bounded assessment, never as journal acceptance or a predicted probability.
 
 Audit task-owned temporary storage at handoff. Preserve source, data, selected/final results, unique checkpoints and recovery materials. Delete only confirmed regenerable, unused intermediates within authorized scope; request approval before affecting history or another project.
+
+## Design handoff
+
+When the author assigns execution to a separate project, stop the experiment workflow at a usable [design handoff](../../assets/templates/experiment-design-handoff.md). Do not launch a trial, recompute outputs or choose parameters to populate a draft table. Distinguish preparation, delivery, acknowledgment, independent file verification and completed measurement. A later prose-only change can reuse the handoff when the condition definitions, mappings, result cells and figure positions have been checked against both versions.
