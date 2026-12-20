@@ -1,5 +1,7 @@
 # Mechanism-Linked Abstracts And Contributions
 
+Check that the opening limitation and the proposed operation concern the same decision. Explain what the operation allows the engineer to distinguish. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
+
 [中文](abstract-and-contribution-craft_CN.md)
 
 Use this guide for revision, not as a sentence template. The transferable lesson from published papers is the relationship between engineering requirements, intermediate objects and evaluated outcomes. An accepted paper can still contain redundant or unsupported prose. Source-reading notes are in [the published evidence index](published-evidence.md).

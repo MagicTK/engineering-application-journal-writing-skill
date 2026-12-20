@@ -1,5 +1,7 @@
 # Building an industrial paper around the decision
 
+Once the primary task is clear, identify which decision changes under the second constraint. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
+
 [中文](industrial-argument-routes_CN.md) · [Topic guide](topic-playbooks.md) · [Sentence review](engineering-revision-pass.md) · [Evidence design](experiment-evidence-design.md)
 
 Use these hypothetical examples to plan an argument or diagnose a weak transition. Every operation and comparison below is conditional. Check the implementation before describing a method, and the results before stating its effect. The examples do not establish terminology, novelty or performance.

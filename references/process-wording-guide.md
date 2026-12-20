@@ -1,5 +1,7 @@
 # Choosing words for industrial process diagnosis
 
+Identify the object, availability time and claim before comparing literal and inflected counts. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
+
 [中文](process-wording-guide_CN.md) · [Terminology bank](engineering-application-terminology-bank.md) · [Decisions for ambiguous terms](terminology-decisions.md)
 
 Start with one decision. Identify the process variable, the unit of observation, what was available when the decision was made, and the output. Choose the verb last. The phrases below are options for describing operations. They are neither quotations nor approved names for new methods.

@@ -1,5 +1,7 @@
 # 从工业问题到摘要、贡献与算法
 
+每次改动都要核查前后句，跨段时再查上一段结尾和下一段开头。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
+
 [English](engineering-revision-pass.md) · [逐句对读表](../assets/templates/sentence-review.md) · [摘要与证据范围](abstract-and-contribution-craft_CN.md)
 
 这是可选写作路径，适用于对照工程期刊逐句改稿、把创新写到具体计算、检查算法框和结构图。先尊重作者的论证次序和编辑范围。若作者已交给学生接管，后续只提炼通用经验，等待新授权再动原稿。作者尚在选择英文时，中文只作为理解辅助，定稿前按作者要求另行确认。

@@ -1,5 +1,7 @@
 # 摘要与贡献：以机制关系组织表达
 
+首提方法前，先核对现有做法和局限是否针对同一决策。贡献须写出具体操作以及它让哪个判断成为可能。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
+
 [English](abstract-and-contribution-craft.md)
 
 总述与贡献列表应连起来读：总述讲组织思路，实质区别由相应分点讲清。若两项确有承接，前一点收在实际产物，下一点说明据此作什么判断；若工作彼此独立，则分别给出依据，不硬造流程。参见[章节指南的双语段落例子](section-writing-guide.md)。

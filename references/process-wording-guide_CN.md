@@ -1,5 +1,7 @@
 # 工业过程故障诊断的英文用词
 
+先分辨动作的对象、数据可用时间和论证条件，再核对逐字命中与词形扩展。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
+
 [English](process-wording-guide.md) · [工程应用术语库](engineering-application-terminology-bank_CN.md) · [易混概念辨析](terminology-decisions_CN.md)
 
 先确定一次诊断涉及哪些过程变量、一条记录代表什么、判断时能取得哪些数据，以及最终输出是什么，再选动词。表中为英文写作备选，中文说明用于辨析含义。例句没有直接摘录论文，也不构成新模块名称的认定依据。

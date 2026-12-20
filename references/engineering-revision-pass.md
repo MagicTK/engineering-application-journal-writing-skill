@@ -1,5 +1,7 @@
 # From an industrial decision to an abstract, contributions and algorithm
 
+Read the neighboring sentences and both paragraph boundaries after each consequential edit. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
+
 [中文](engineering-revision-pass_CN.md) · [Sentence comparison sheet](../assets/templates/sentence-review.md) · [Evidence in the abstract](abstract-and-contribution-craft.md)
 
 Use this guide when a passage needs sentence-level comparison, when a contribution names a module without explaining its purpose, or when checking an algorithm against the figures. Respect the author's argument and scope. After handoff, work on reusable guidance separately. Resume editing the manuscript only when asked. If the author wants to settle the English first, defer the final translation.

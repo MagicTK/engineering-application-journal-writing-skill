@@ -1,5 +1,7 @@
 # From a method equation to a conclusion
 
+Check first mention order, section and actual figure page separately. Match every annotated image to its frame and coordinates. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
+
 [中文](from-method-to-findings_CN.md) · [Industrial problems](industrial-argument-routes.md) · [Wording](process-wording-guide.md) · [Experiment design](experiment-evidence-design.md) · [Figures](figure-and-latex-production.md)
 
 Use the same engineering decision to check the equations, algorithm, figures, case studies and conclusion. The drying example below is fictional. Use the reasoning only where the actual method, operating records and evaluation support it.

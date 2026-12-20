@@ -1,5 +1,7 @@
 # 围绕工业判决组织论文
 
+选定主问题后，用第二个约束检验哪个判断改变了。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
+
 [English](industrial-argument-routes.md) · [分题指南](topic-playbooks.md) · [逐句核对](engineering-revision-pass_CN.md) · [实验证据设计](experiment-evidence-design.md)
 
 下文均为假设情形，供构思论文或检查段落衔接时选用。写入方法前先核实实现，评价效果前先核实结果。这些例子不能用来证明某个术语已有公认定义、某项技术有创新性或某个模型性能更好。

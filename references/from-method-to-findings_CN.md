@@ -1,5 +1,7 @@
 # 从方法公式写到实验结论
 
+核查正文首次提图的顺序、章节和实际图页。成对图像还要核对帧号、标注与坐标。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
+
 [English](from-method-to-findings.md) · [工业问题与论证](industrial-argument-routes_CN.md) · [过程用语](process-wording-guide_CN.md) · [实验设计](experiment-evidence-design.md) · [图表制作](figure-and-latex-production.md)
 
 选定一项工程判断，顺着公式、算法、图示、案例和结论逐项检查。以下烘干批次为虚构示例。实际写作时，先核对方法实现、工艺记录和评估依据，再决定哪些论述适用。
