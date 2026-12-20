@@ -12,6 +12,11 @@ import re
 
 
 RULES = {
+    "variable-role": (r"\b(?:donors?|recipients?|acquired\s+readings?|held[- ]out\s+quer(?:y|ies)|outer[- ]query|new\s+runs?)\b", "Identify the physical quantity, run or test configuration. Keep a donor role only with a defined selection and transfer rule. Distinguish test cases from attention queries."),
+    "actor-and-object": (r"\b(?:fit(?:ting)?\s+(?:the\s+)?probes?|feed(?:ing)?\s+(?:the\s+)?(?:probs?|props?)|probes?\s+the\s+classifier|assign(?:s|ed|ing)?\s+to\s+attributes?)\b", "Who acts on which quantity, and what is the output? Preserve technical uses of a probe. Describe the actual training target or input perturbation."),
+    "attention-domain": (r"\b(?:(?:donor|cross[- ](?:sampling[- ])?rate|cross[- ](?:stage|variable|channel|attribute)|channel[- ]wise|scaled\s+dot[- ]product)\s+attention|attend(?:s|ed|ing)?\s+to)\b", "Check the query, keys, values and normalization set, including self-membership. Confirm that the name identifies the actual dimension or operator."),
+    "submodule-function": (r"\b(?:frozen\s+probes?|disjoint\s+(?:labeled\s+)?folds?|two\s+views|fixed\s+class|margin\s+retention|read[- ]?outs?|headouts?)\b", "Name the data split, retained measurement set, class margin or classifier output. Keep fold for a documented validation split. A training state alone does not explain the submodule."),
+    "module-purpose": (r"\b(?:(?:response|read[- ]?out|interaction|aggregation|recovery|feature)\s+(?:block|module|branch)|selective\s+(?:class\s+)?supervision|hierarchical\s+aggregation|bounded\s+(?:detail\s+)?correction)\b", "Which process constraint and diagnostic decision does the module address? Verify the hierarchy, bound or selection rule before retaining the qualifier."),
     "attribute": (r"\battributes?\b", "Distinguish measured variables, semantic/graph attributes and the verb attribute."),
     "record": (r"\brecords?\b", "Distinguish database/log records, learning samples and the verb record."),
     "state-condition": (r"\b(?:process|operating|operational|prototype)\s+(?:state|conditions?)s?\b", "Identify the physical, inferred or latent object; do not replace state with condition automatically."),
@@ -34,7 +39,7 @@ NONPROSE_ENVIRONMENT = re.compile(
     r"\\begin\s*\{thebibliography\}.*?\\end\s*\{thebibliography\}", re.S
 )
 NONPROSE_ARGUMENT = re.compile(
-    r"\\(?:cite\w*|[Cc]ref|[Cc]pageref|autoref|pageref|eqref|ref|label|"
+    r"\\(?:cite\w*|[Cc]ref|[Cc]pageref|autoref|pageref|eqref|ref|label|hypertarget|hyperlink|"
     r"parencite|textcite|autocite|footcite|nocite|url|path|href|bibliography|bibliographystyle|"
     r"input|include|includegraphics|includepdf)"
     r"\*?(?:\s*\[[^\[\]]*\]){0,2}\s*\{[^{}]*\}"
