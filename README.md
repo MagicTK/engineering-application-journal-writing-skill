@@ -4,6 +4,8 @@ Trace one engineering decision across the terms, equations, figures and experime
 
 [中文](README_CN.md) | [Install](#install) | [Writing example](#a-small-writing-example) | [Start here](SKILL.md) | [Skills](#choose-a-skill) | [Terminology](references/terminology-decisions.md) | [Evaluation](evals/README.md)
 
+[Multimodal learning](references/multimodal-learning.md) · [Bilingual terminology](references/multimodal-terms.md)　Distinguish weak supervision, few-shot settings, missing modalities and interruptions within a time series.
+
 [What can a partially verified study actually score?](references/when-the-reference-is-missing.md) Four worked cases connect the Introduction to the experimental claim.
 
 [What should an agent or an edge study count?](references/tool-decisions-and-edge-evidence.md) Compare tool choice, completed answers and timely correct delivery on six fictional requests.
@@ -173,7 +175,7 @@ Keep proposed, approved, implemented and verified changes distinct. A polished p
 
 ### Repository Map
 
-The current branch contains **28 Skill-entry Markdown files, 50 reference Markdown files and 15 working-template Markdown files**. The entries form 14 English/Chinese pairs. Load references by task rather than reading the whole library on every request.
+The current branch contains **28 Skill-entry Markdown files, 52 reference Markdown files and 15 working-template Markdown files**. The entries form 14 English/Chinese pairs. Load references by task rather than reading the whole library on every request.
 
 - [Review the argument](references/engineering-revision-pass.md) across the introduction, abstract and contributions. Use the [comparison sheet](assets/templates/sentence-review.md) to record the previous wording, the rationale for a change and the supporting evidence.
 - Use [names and operations](references/operation-names.md) to check whether the attention keys and values come exclusively from other rate groups.
