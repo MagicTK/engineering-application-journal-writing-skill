@@ -9,6 +9,8 @@ description: Perform a submission-level rigor review of an engineering-applicati
 
 Suite version: `4.5.1`
 
+Audit a decision from [the equation to the conclusion](../../references/from-method-to-findings.md). Verify figure declarations, numbering, first mentions and rendered pages, and check the population behind each result. Resolve unclear operations against the [wording guide](../../references/process-wording-guide.md).
+
 ## Mission
 
 Review the manuscript as an engineering-journal referee, not only as a language editor or ML benchmark reviewer.
@@ -21,6 +23,8 @@ Lead with actionable findings. Distinguish manuscript errors, unsupported claims
 <!-- invariant: claim-evidence-alignment -->
 <!-- invariant: layout-lock -->
 <!-- invariant: calibrated-claims -->
+
+When local source is available, [review the paragraph sequence](../../references/engineering-revision-pass.md#check-the-paragraph-sequence-against-the-manuscript). Review repeated openings, figure-led paragraphs and premature case names in context.
 
 ## 1. Establish Review Scope
 
@@ -249,11 +253,23 @@ For a full manuscript, use [Revise the engineering argument and its evidence](..
 
 Ask a reader to identify the inputs, operation and consumer from the printed framework and detail figures; verify their answer against the method and the evidence. See [cross-figure checks and revision roles](../../references/manuscript-coherence-and-comparative-visuals.md).
 
-## Check Changes in Classification and Intervention Timing
+## Challenge the mechanism before accepting a revision
+
+For each leading claim, identify an observable change in the final decision and a competing explanation. Check whether a preliminary rule can bypass the learned component. If two components changed together, compare all four combinations on the same eligible cases when stored predictions permit it. Report which cases change, which become correct, and which newly fail. Distinguish the scope of a paired diagnostic intervention from the full test population.
+
+Classify each result as a fitted example, a held-out evaluation, a retrospective reanalysis, or a prospective replication. A verified source package establishes reproducibility of the manuscript. A recommendation on the research also requires evidence about the competing explanation. Record the specific claim to withdraw or narrow if that evidence fails.
+
+## Verify the comparator and the event clock
+
+For every statement that an outcome rose or fell, name the two methods, the same eligible cases, and the denominator. Read the two counts from the original tables or confusion matrices. If the text switches references, include all relevant counts in one sentence or row. Verify changes on paired samples. A wrong fault label that changes to a normal prediction during a fault is a missed alarm. Aggregate accuracy can stay constant while the type of error changes.
 
 For paired windows with one true class and one prediction per method, verify that corrections, new errors and switches between wrong labels sum to all changed decisions. Corrections minus new errors must equal the change in the number correct. For a transition out of a specific error, use windows with that true class and starting prediction as the denominator. Count abstentions separately.
 
 For adjustments to flow and pressure, verify the starting input for each contrast on the same windows and fitted model. Compare the joint adjustment with the original input for the total change, and with the flow-only adjustment for the additional change from adjusting pressure. To assess pressure adjustment alone, compare it directly with the original input while leaving flow unchanged. Recount transitions from each starting prediction.
+
+When a decision requires consecutive windows, identify the clock origin, event boundary, treatment of a straddling window, and the time at which confirmation is recorded. Check earlier windows for the same fault. Distinguish the first confirmation in the record, the first confirmation after the event, an alarm that persists across onset, and an alarm that recurs after a gap. Trace the wording from the abstract to the conclusion.
+
+When a diagram illustrates a calculation, compare its example with actual sample counts. Equal-length records cannot test the benefit of balancing records by length. A second run under the same schedule supplies another record. Evidence for transfer to another condition requires a documented change in process operation.
 
 ## Match each check to the version it covers
 
@@ -288,3 +304,27 @@ Compare the decision rules at a common threshold and again at matched coverage. 
 State when the ranking and tie rules were chosen. If either method falls short of the planned coverage, report the achieved coverage and leave error at the planned level unestimated. With no accepted normal cases, the conditional false alarm rate is undefined.
 
 For a classifier that must assign every case, count corrected errors and new errors on the same windows. Among the new errors, count those for which reconstruction improved. Trace their true and predicted classes before recommending a longer history or a stricter constraint.
+
+## Check reconstruction near the diagnostic decision
+
+When gaps of different lengths end at the same decision time, changing the length can change both the last available measurement and the samples being scored. Compare each method over the full gap and over the same final samples. Use predictions made at the same cutoff.
+
+For each length, count windows where the method reduces the error over the full gap but increases it near the decision. Count the reverse cases and ties separately. Report how many runs contribute to each count. State which windows enter each mean.
+
+Compare absolute errors as well as rankings. A method can lose to the reference less often as the gap grows even while its own error rises. Check whether the reference also deteriorates. Evidence of fewer diagnostic errors requires paired fault predictions.
+
+## Verify names from variables to modules
+
+Trace a module back to its inputs and reconstruct its diagnostic output from those inputs. Check whether the normalization set includes the query itself. Report visible terms, internal identifiers and unused files separately.
+
+[Five checks and the cross-rate attention example](../../references/operation-names.md)
+
+## Match the conclusion to the observation population
+
+Check the raw denominator, independent unit and retained subset for every contrast. Repeated windows, fitted records, independent runs in a development release and the separate test release can all have legitimate but different roles. Identify whether the intervention changed at fitting time, decision time or both. If a scalar diagnostic score ranks faults well while the classification rule raises frequent false alarms, preserve both findings. A plot of class probabilities describes model outputs even if the same projection method is also used to plot internal features.
+
+## Check whether a change in scores can alter the diagnosis
+
+For a correction limited to two classes, compare the higher corrected score with the final scores of every other class. A smaller loss within the pair can leave another class in first place. Check both corrections and new errors on the same records.
+
+For a fixed classifier whose pairwise score differences are affine in one mixing weight, a class that wins at both endpoints under a fixed class order wins throughout the interval. If endpoint winners differ, the class labels alone generally cannot identify the weights that recover the recorded class. That check needs the endpoint scores or their differences from a common reference for all classes. Distinguish a bound on possible corrections from the result at the weight selected on validation data. A nonlinear operation after mixing requires a fresh derivation.
