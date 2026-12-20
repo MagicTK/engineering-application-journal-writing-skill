@@ -9,6 +9,14 @@ description: Orchestrate end-to-end work on data-driven industrial and engineeri
 
 Suite version: `4.5.1`
 
+For a paper spanning two constraints, choose an [industrial argument](references/industrial-argument-routes.md) and explain how the second constraint changes the decision. Check the [process wording](references/process-wording-guide.md) against engineering papers and use the [local phrase search](scripts/check_phrase_contexts.py) for disputed terms. Follow the same operation through the [equations, first figure mentions, case studies and conclusion](references/from-method-to-findings.md).
+
+For a revision across several sections, [compare exemplars and trace the decision](references/engineering-revision-pass.md). Preserve the author’s argument, identify the competing explanation, and check a representative measurement through the abstract, method, diagram and conclusion. Use the [comparison sheet](assets/templates/sentence-review.md) for edits that require a decision.
+
+Before delivery, [explain why the method fits the process](references/engineering-revision-pass.md#explain-why-the-method-fits-the-process). Check repeated openings across paragraphs. State the engineering observation or claim before directing the reader to a figure. Avoid figure-led openings in body paragraphs.
+
+When local source is available, [review the paragraph sequence](references/engineering-revision-pass.md#check-the-paragraph-sequence-against-the-manuscript). Review repeated openings, figure-led paragraphs and premature case names in context.
+
 ## Mission
 
 Build an engineering paper around a traceable scientific chain:
@@ -61,6 +69,8 @@ First determine the working mode:
 For first drafts and substantive revisions, use the [published-paragraph comparison](references/argument-and-prose-craft.md#published-paragraph-review) when planning the argument. Establish which claims apply to a general method and where the engineering case begins before naming individual instruments or units.
 
 For direct revision, implement and verify the requested changes. Discuss first only when a decision would change task definition, novelty, method meaning, evidence scope, or protected layout.
+
+For an engineering abstract, follow the author's argument and define the process quantities before naming learned objects. Carry the main design choice through the introduction and linked contributions. Close with the application and the finding that the actual evidence supports. See the [sentence and evidence checks](references/abstract-and-contribution-craft.md).
 
 For abstract/contribution linkage, use [engineering-abstract-contributions](skills/engineering-abstract-contributions/SKILL.md) and its minimal body-synchronization ledger. For authorized training or reruns, use [engineering-experiment-automation](skills/engineering-experiment-automation/SKILL.md); writing alone does not authorize execution. For disputed words, consult [context-sensitive terminology](references/terminology-decisions.md) and [published evidence](references/published-evidence.md), not a universal blacklist.
 
@@ -216,3 +226,9 @@ Mechanical validation is not scientific approval. A manuscript remains blocked w
 ## Assigning a manuscript revision
 
 For a full revision, use the [responsibilities and cross-figure review](references/manuscript-coherence-and-comparative-visuals.md) to assign source ownership, connect the abstract and contributions to evidence, and verify the printed framework against its detail figures.
+
+## Verify names from variables to modules
+
+Apply the five checks to each manuscript before deciding on the method and before release. Record which names to retain, revise or verify.
+
+[Five checks and the cross-rate attention example](references/operation-names.md)

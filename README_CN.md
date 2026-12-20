@@ -167,7 +167,12 @@ python3 scripts/install_suite.py --copy
 
 ## 文件怎样组织
 
-4.5.1 包含 **28 个 Skill 入口 Markdown、35 份专题参考 Markdown、13 份工作模板 Markdown**；英文和中文入口合计为 14 对，不是 28 套不同方法。参考资料按任务加载，不会要求每次把整个库读完。
+当前分支包含 **28 个 Skill 入口 Markdown、45 份专题参考 Markdown、15 份工作模板 Markdown**。英文和中文入口合计为 14 对，不是 28 套不同方法。参考资料按任务加载，不会要求每次把整个库读完。
+
+- [核对引言、摘要和贡献](references/engineering-revision-pass_CN.md)。先查工艺判断的依据，再读相邻段落。用[对读模板](assets/templates/sentence-review.md)记录旧稿问题、当前措辞和待核证据。
+- [变量与模块命名](references/operation-names_CN.md)说明哪些运算适合称为跨速率注意力。
+- [实验设计交接](assets/templates/experiment-design-handoff.md)给出对照、指标和待填表格。[独立核查示例](evals/design-handoff-examples.md)列出应保留的判断条件。
+- [测量状态图例](assets/figure-components/measurement-states.md)用同一条时间轴区分未安排采样、丢测和训练遮蔽。
 
 | 目录 | 内容 |
 |---|---|
@@ -197,11 +202,27 @@ python3 scripts/install_suite.py --copy
 
 只读术语筛查：
 
+[段落检查](scripts/review_paragraphs.py)只读本地稿件，提示以图号开头的正文和引言中连续的相似起句。加 `--outline` 可查看首尾摘录。案例及对比方法的名称按稿件另行指定。工具只能辅助查找，原句及前后文仍需审读。
+
 ```bash
 python3 scripts/audit_terminology.py manuscript.tex --min-count 3
+python3 -B scripts/review_paragraphs.py manuscript.tex --outline
 ```
 
 工具排除百分号注释、字面 `iftrue`/`iffalse` 的非活动分支、comment 环境、常见引用键/交叉引用键、网址目标、字面带花括号的`input`/`include`/`includegraphics`/`includepdf`目标及字面 `thebibliography` 环境；comment 环境只在启用的字面分支中开启。保留源行号和超链接显示正文，输出待审候选和高频搭配。普通段落内的源文件换行可连接成同一搭配，`line` 与 `end_line` 标出起止行；空段、字面 `\par`、排除的元数据及条件/comment环境指令行保守地隔开搭配。识别字面百分号注释对换行的抑制，不一律把换行当空格。不展开任意 TeX 宏、不读取包含文件、不自动判错、不改原文。无花括号/自定义/嵌套语法、verbatim及类别码变化仍需人工核查，最终对照活动正文和 PDF。
+
+### 分组对读本地范文
+
+先确定[工业问题的论证顺序](references/industrial-argument-routes_CN.md)，再核对[过程变量和操作的表述](references/process-wording-guide_CN.md)。将同题工程期刊与底层方法论文分别放入两个目录，逐个比较名词或动宾搭配。
+
+```bash
+python3 -B scripts/check_phrase_contexts.py --engineering papers --method methods \
+  --phrase "sampling interval" --phrase "extract temporal features"
+```
+
+[词组检索](scripts/check_phrase_contexts.py)读取本地 UTF-8 文本、Markdown 和 PDF，读 PDF 需另有 `pypdf`。同一论文的不同版本可传 `--engineering study=first.pdf --engineering study=revision.pdf` 归为一篇。默认 JSON 只用序号标识来源和候选词。按输入顺序查命中页，另行复核 `pages_with_missing_glyphs` 标出的缺字页。返回码 1 表示覆盖不完整。稀有词需结合原句判断。若选择输出文件名或词组原文，请将报告留在本地。
+
+交付前按[从方法公式到实验结论](references/from-method-to-findings_CN.md)核验两个案例的判定对象、每张图的首次引用与成稿页码，最后用实测判定记录核对结论。
 
 ## 证据、隐私与来源
 

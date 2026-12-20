@@ -171,7 +171,12 @@ Keep proposed, approved, implemented and verified changes distinct. A polished p
 
 ### Repository Map
 
-Version 4.5.1 contains **28 Skill-entry Markdown files, 35 reference Markdown files and 13 working-template Markdown files**. The entries form 14 English/Chinese pairs, not 28 different methods. Load references by task rather than reading the whole library on every request.
+The current branch contains **28 Skill-entry Markdown files, 45 reference Markdown files and 15 working-template Markdown files**. The entries form 14 English/Chinese pairs. Load references by task rather than reading the whole library on every request.
+
+- [Review the argument](references/engineering-revision-pass.md) across the introduction, abstract and contributions. Use the [comparison sheet](assets/templates/sentence-review.md) to record the previous wording, the rationale for a change and the supporting evidence.
+- Use [names and operations](references/operation-names.md) to check whether the attention keys and values come exclusively from other rate groups.
+- [Experiment design handoff](assets/templates/experiment-design-handoff.md) gives a comparison table with open outcome cells. [Review examples](evals/design-handoff-examples.md) show what can be inferred from a design.
+- Use the [measurement diagram](assets/figure-components/measurement-states.md) to distinguish an unscheduled instant, an absent measurement and a training mask on a shared clock.
 
 | Location | Contents |
 |---|---|
@@ -201,11 +206,27 @@ A paper need not have two datasets, a fixed number of contributions, a 200-word 
 
 Read-only terminology candidates from a local source:
 
+The [paragraph review](scripts/review_paragraphs.py) reads local drafts and flags figure-led paragraphs and repeated introductory openings. Add `--outline` for opening and closing excerpts. Supply the case and comparison names relevant to the manuscript. Check each passage in context.
+
 ```bash
 python3 scripts/audit_terminology.py manuscript.tex --min-count 3
+python3 -B scripts/review_paragraphs.py manuscript.tex --outline
 ```
 
 The tool skips percent comments, inactive literal `iftrue`/`iffalse` branches, comment environments, common citation/reference keys, URL targets, literal braced `input`/`include`/`includegraphics`/`includepdf` targets and literal `thebibliography` blocks. A comment environment opens only in an active literal branch. It preserves source line numbers and linked display prose. Ordinary line wraps within a paragraph can form one candidate or recurring phrase; `line` and `end_line` locate its source span. Empty paragraphs, literal `\par`, excluded metadata and conditional/comment-environment directive lines conservatively separate spans. Literal percent-comment newline suppression is recognized. It does **not** expand arbitrary TeX macros, inspect included files, prove a phrase wrong or edit the manuscript. Verify active text against the compiled PDF; unbraced/custom/nested syntax, verbatim and changed category codes still need manual review.
+
+### Compare wording across local papers
+
+Choose the [industrial problem](references/industrial-argument-routes.md), then check the [wording of the operation](references/process-wording-guide.md). Compare one noun or verb phrase at a time in a curated engineering collection and a separate method collection.
+
+```bash
+python3 -B scripts/check_phrase_contexts.py --engineering papers --method methods \
+  --phrase "sampling interval" --phrase "extract temporal features"
+```
+
+The [phrase check](scripts/check_phrase_contexts.py) reads local UTF-8 text, Markdown and PDFs with the optional `pypdf` package. Supply matching work labels, such as `--engineering study=first.pdf --engineering study=revision.pdf`, for known editions. The default JSON identifies sources and candidates by number. Check the pages for each phrase in input order, including any `pages_with_missing_glyphs`. Exit 1 indicates incomplete coverage. Rare wording calls for judgment. Keep reports with optional file names or phrase text private.
+
+Before delivery, [trace the method through both cases](references/from-method-to-findings.md). Verify the first body reference and actual page for every figure, then check the conclusion against the decisions counted in the experiments.
 
 ## Evidence, Privacy And Attribution
 
