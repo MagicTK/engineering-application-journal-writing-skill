@@ -111,6 +111,29 @@ When correcting an overclaimed ending, write the supported finding at its actual
 
 Do not introduce class imbalance, every fault label or hardware detail in the abstract merely because it occurs in the dataset. Include such a fact when central to the problem or necessary to interpret the result; otherwise develop it in data analysis, metrics or implementation details. Quantitative results may be useful when supported and permitted by the author and venue.
 
+### Work through a multistage example
+
+Use these fictional examples to test the argument. Select only operations and outcomes that the current manuscript establishes.
+
+In a continuous process, a change in feed composition can affect both a reactor and a downstream separator. A fluctuation in reactor temperature alone may have more than one explanation. A reader can now understand why the pressure and composition measurements from the separator matter. If a method combines all separator measurements before examining the reactor variables, the same combination reaches every reactor variable. The example motivates a precise alternative. Let the observed changes in the reactor determine which separation measurements contribute to diagnosis.
+
+Once the need is clear, introduce the learned object. For example, a group may comprise variables from one production stage whose recent trajectories have similar features. Say what can change from one observation window to another, such as the weight of a variable in the group. Distinguish that weight from the weight given to information from another stage. The physical assignment of sensors to stages can remain fixed. A static record does not establish a trajectory or a frequency component.
+
+The final introduction paragraph explains the proposed answer to the last unresolved difficulty. Each contribution goes one operation deeper. For example, explain which temporal features reveal a change, how those features govern membership in a group, and how that group determines the information taken from other stages. A comparison with stage-level fusion is meaningful when it identifies exactly where the weights can differ. Use a contrast with a familiar method only where its scope is accurate. Do not claim a gain from the architecture alone.
+
+### Choose the close that matches the evidence
+
+| Available evidence | Illustrative English close |
+| --- | --- |
+| Two completed studies with consistent benefit | The proposed method is applied to fault diagnosis in a simulated reactor and an industrial separation process. In both cases, it distinguishes feed disturbances from sensor faults more reliably than the reference method. |
+| Effects differ by process | Case studies on a reactor and a separation unit show that the correction reduces missed faults in the reactor but increases false alarms in the separation unit. |
+| Only a component has been tested | Tests on reactor data show that the temperature estimate remains accurate during short interruptions in measurement. |
+| Evaluation designed but incomplete | The evaluation will examine whether the method can distinguish feed disturbances from sensor faults when temperature measurements are missing. |
+
+Where warranted, a concise sentence about effectiveness can replace a list of scores. Use “engineering applicability” only if the evaluation actually tests conditions relevant to use. A benchmark alone does not establish performance in a plant. When only one of two cases is complete, attribute the finding to that case alone.
+
+Check by reading only the first and last sentences. Do they ask and answer the same engineering question? Read from the end of each method sentence to the start of the next. Can the reader name what is passed forward, what changes, and how that affects the decision? In the conclusion, explain the practical consequence or a boundary on use. Avoid repeating the abstract verbatim.
+
 ## 6. Synchronize Meaning, Not Identical Wording
 
 | Section | Synchronization question |

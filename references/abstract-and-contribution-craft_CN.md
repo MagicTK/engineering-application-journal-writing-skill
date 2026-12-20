@@ -89,6 +89,29 @@ effectiveness 需要任务证据。engineering applicability 应说明适用对�
 
 类别不平衡、所有故障类别和硬件细节不必机械放进摘要；若它们正是研究问题或影响结论解释，则可以保留，否则在数据分析、指标及实现设置展开。实验数字是否出现由证据、作者和期刊要求决定，不设通用禁令。
 
+### 以多工序诊断为例逐句推敲
+
+以下是虚构示例，用于检查论证。落到实际稿件时只选原文和实证支持的操作与结果。
+
+连续生产中，进料组分变化可能同时影响反应器和下游分离器。单看反应温度的波动，往往难以判明原因。读到这里，读者就能理解为什么还要看分离工序的压力和组分。若某类方法先把分离工序的全部测量合并，再与反应工序的变量关联，则每个反应变量获得的都是同一种组合。由此引出本文思路，依据反应工序当前的变化，判断分离工序中的哪些测量对诊断更有用。
+
+先说清为什么需要分组，再介绍由数据得到的对象。例如，把同一道工序内近期变化特征相近的变量归为一组。要说清随观测窗口变化的是哪个量，例如某个变量在组内的权重。这与另一道工序的信息在判断中所占的权重含义不同。传感器所属的物理工序可以始终不变。单条静态记录本身无法提供时序轨迹或频率成分。
+
+引言末段回答最后一个未解决的困难。各项贡献再向具体运算深入一步。例如，哪些时序特征刻画了变化，这些特征如何影响分组，随后每组如何确定需要哪些其他工序的信息。与工序级融合比较时，要指出权重究竟可以在哪一层发生差别。只有比较范围准确时才引入参照方法，不能仅凭结构推断性能提高。
+
+### 按实际证据选择收束句
+
+| 证据情况 | 英文示例 |
+| --- | --- |
+| 两个案例均已完成且效果一致 | The proposed method is applied to fault diagnosis in a simulated reactor and an industrial separation process. In both cases, it distinguishes feed disturbances from sensor faults more reliably than the reference method. |
+| 效果因过程而异 | Case studies on a reactor and a separation unit show that the correction reduces missed faults in the reactor but increases false alarms in the separation unit. |
+| 只验证了局部操作 | Tests on reactor data show that the temperature estimate remains accurate during short interruptions in measurement. |
+| 已有设计但未完成实测 | The evaluation will examine whether the method can distinguish feed disturbances from sensor faults when temperature measurements are missing. |
+
+证据充分时可用一句定性的有效性结论代替分数清单。只有实际检验了相关使用条件，才写“工程适用性”。仅凭基准测试不能断定现场表现。两个案例只完成了一个，结论就只归于已完成的案例。
+
+单读首尾，看最后是否回答开头提出的工程问题。连读每个方法句的末尾和下句开头，检查读者能否指出上一步给出什么、下一步改变什么、判决因此有什么不同。结论应补充这一发现对应用的意义或其适用范围，避免照抄摘要。
+
 ## 6. 同步含义，不要求全文同句
 
 引言核查缺口是否支撑机制；贡献核查推进与职责；动机/问题核查输入、标签和假设；总览与模块首尾核查顺序、串并联与输出去向；图和公式核查尺度、维度、箭头；实验核查新增作用是否确已评价；讨论/结论核查证据强度。
