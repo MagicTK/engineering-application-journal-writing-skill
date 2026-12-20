@@ -9,6 +9,8 @@ description: Design, audit, and organize experimental evidence for engineering-a
 
 Suite version: `4.5.1`
 
+Select the [comparison for the industrial problem](../../references/industrial-argument-routes.md), then write [separate case openings](../../references/from-method-to-findings.md). Check which observations and labels exist in each case before interpreting errors.
+
 ## Mission
 
 Make every experiment answer a scientific or engineering question. Replace result accumulation with a traceable evidence chain:
@@ -353,3 +355,15 @@ When a label belongs to the last product in a sequence, compare its measurements
 If the features have the same meaning and scale at both positions, fit a classifier for each position. Evaluate each classifier with both inputs. Give the four scores for each allocation of labels. Compare inputs within each fitted classifier before comparing the two refitted systems.
 
 A large difference between the refitted systems can coexist with little change when the test input alone moves. Report which normal products and which defect classes account for the difference. State how many distinct products supplied labels across repeated allocations.
+
+## Preserve the comparison the author asked to make
+
+For an experiment design, recover the earlier table and identify which columns specify conditions and which require observed outcomes. Put the comparison methods in the rows. Give the denominator for each rate in the heading or caption. Keep matched results and adverse observations. A dash can denote a pending outcome only if the caption defines it. Explain infeasible comparisons separately.
+
+Use the [table and figure handoff](../../assets/templates/experiment-design-handoff.md) to preserve original row labels, planned ablations, sensitivity axes and the locations of the figures. Distinguish a count derived from the sampling schedule from measured diagnostic performance.
+
+## Separate changes in a decision rule and a classifier
+
+A rule may classify some records directly and send the rest to a classifier. If training changes both components, check that each classifier can process every record referred by either rule. Where the saved outputs permit, cross the two rules with the two classifiers on the same evaluation records. Retain each component's fitted preprocessing. A fixed rule holds the referred records constant. A different rule can change both the direct decisions and the cases that reach the classifier.
+
+Let $S_{ij}$ be the same performance measure for rule $i$ and classifier $j$. Report the four combinations. Along one path the changes are $S_{10}-S_{00}$ and $S_{11}-S_{10}$. Along the other they are $S_{01}-S_{00}$ and $S_{11}-S_{01}$. Both paths must sum to $S_{11}-S_{00}$. If the two paths assign different gains to a component, condition its contribution on the companion component. With outputs only for the original referrals, restrict the classifier comparison to their intersection and report its size.
