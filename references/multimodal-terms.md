@@ -228,3 +228,29 @@ The following expressions describe design choices. Reading links point to relate
 | test-time adaptation | 测试时适应 | 区分逐样本重置和跨样本更新，明确顺序与标签可见性。 | [参照](https://openreview.net/forum?id=xJMHBa9LwL) |
 | risk–coverage curve | 风险与覆盖率曲线 | 在每个接受比例下报告已判样本的错误，并单列暂缓判定的阳性比例。 | [参照](https://proceedings.mlr.press/v97/geifman19a.html) |
 | deployment-time missingness | 部署阶段缺失 | 区分推断时某路长期不可用、偶发中断与训练数据不齐。 | [参照](https://doi.org/10.1109/TII.2024.3396339) |
+
+
+## 13 异步采样与同步缺失 · Sampling and missingness
+
+Describe when each source is expected to report, then state which expected observations are unavailable at the decision time. An asynchronous schedule can be complete. Independently sampled gaps may overlap.
+
+先列各路应当采集的时刻，再判断到截止时刻有哪些记录没有收到。两台仪表即使各自等间隔采样，也可能在不同时间更新。无计划采样的时刻不计入丢失。若没有计划表，应说明怎样从完整记录构造遮蔽，避免用相邻时间戳的差直接诊断设备故障。
+
+| English | 中文建议 | 使用前核对 | 对照阅读 |
+|---|---|---|---|
+| asynchronous sampling | 异步采样 | 说明各路更新时刻的关系。分开报告采样周期、时钟偏移及传输延迟。 | [时间序列](https://proceedings.mlr.press/v267/gupta25a.html) · [多源记录](https://proceedings.mlr.press/v202/zhang23v.html) |
+| temporal registration | 时间配准 | 交代怎样把各路测量对应到参考时间。插值到同一网格后仍需标明实际采样位置。 | [多传感器时间配准](https://hkxb.buaa.edu.cn/CN/abstract/abstract21178.shtml) |
+| asynchronous missingness (AM) | 异步缺失 | CondVS4 图 1 中，易失变量独立或近似独立缺失，其余变量仍可测。独立并不保证空档互不相交。 | [原文定义](https://doi.org/10.1109/TII.2026.3687970) |
+| synchronous missingness (SM) | 同步缺失 | 在同一文献中指多个易失变量同时缺失，其余变量仍可测。另文沿用时需交代覆盖了哪些信号。 | [原文定义](https://doi.org/10.1109/TII.2026.3687970) |
+| system-wide missingness (SWM) | 全系统缺失 | 在所定义的系统范围内，某一时刻或连续时段没有任何变量可测。若仍能读取历史缓存，需另行交代。 | [原文定义](https://doi.org/10.1109/TII.2026.3687970) |
+| stripe missingness | 条带状缺失 | 回转窑研究中各传感器分别生成运行与停机状态序列。该文的块状缺失则共用一个状态序列。 | [回转窑研究，图 2](https://doi.org/10.1109/TII.2026.3730888) |
+| partially overlapping intervals | 部分重叠区间 | 两段有正时长的交集，且各有一段落在对方之外。若一段完全包含另一段，另列包含关系。 | [工业缺测形态对照](https://doi.org/10.1016/j.conengprac.2026.107274) |
+| contiguous missing segment | 连续缺失段 | 报告连续未观测的计划采样数和实际时长。对不规则记录，二者不能用一个固定频率互换。 | [连续缺失示例](https://html.rhhz.net/DDCLYDQDLX/html/12343.htm) |
+
+**写作示例 · Protocol wording**
+
+The sensors sampled at different rates. We generated an independent outage sequence for each sensor and measured how long their outages overlapped.
+
+各传感器按不同频率采样。我们为各传感器独立生成中断序列，再统计中断重叠的时长。
+
+AM、SM 和 SWM 在上表中沿用指定论文的定义，条带状缺失也受原文构造方式限定。区间关系是描述实际掩码的另一种方法。报告多段中断时，先合并同一路的重叠区间，再给各路累计缺失时长、共同缺失时长及最长连续空档。报告在线结果时，只在收到新观测后标记恢复，勿让模型提前知道缺段的终点。
