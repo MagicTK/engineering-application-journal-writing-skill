@@ -770,3 +770,17 @@ For a paired evaluation, retain case identifiers and report both directions of a
 For a nominal capacity limit, record the realized width after clipping by available inputs. A sensitivity plot can contain several labels for the same operating point. For independent repeats, count distinct runs. In a timing study, report the acquisition clock, arrival clock and timer boundaries. Describe training hardware separately from the inference device, and identify whether buffering, transfer and decoding enter the measurement. A simulation can establish feasibility under specified assumptions without measuring latency on a device.
 
 同一对照跨稿复用时，追到划分、输入、配置、预测文件及聚合方法。发现同值先核对条件，不能据此断定有误。出现方向反转时，先在同一版本复算整行，再决定能否保留原解释。见[对照与反例](rigor-and-handoff.md#revision-decisions)。
+
+## Match the target time before interpreting overlap
+
+A delay can change both the available input and the reference used for scoring. When comparing two decisions, hold the reference time fixed. If the question concerns the first frame recorded after an interruption, use its annotation. If the question concerns an end-of-interval decision, name that endpoint. A source timestamp alone cannot identify the first packet received. Agreement between two annotations measures how much the reference changed. Measuring model performance requires predictions from admissible inputs.
+
+For nonempty regions A and B, let q be the smaller area divided by the larger area. Intersection over union cannot exceed q, since the intersection cannot exceed the smaller area and the union contains the larger one. Split the loss as
+
+> 1 − IoU = (1 − q) + (q − IoU).
+
+The first term is unavoidable given the two areas. The second measures the remaining shortfall from containment. Shape, position, registration and annotation can all affect it. Neither term identifies a physical cause. For concentric regions where one contains the other, the second term vanishes even when IoU is low. Two disjoint regions of equal area give the opposite case. Use a separate convention for empty masks.
+
+When comparing delays, compute paired differences of both terms over the same examples. A component of a difference can exceed the total when the other component has the opposite sign. Report the signed contrasts. For overlapping windows, compare window and episode averages, state the episode rule and check whether one episode crosses the split. If an episode also appears in training, do not describe it as an unseen event.
+
+**核对示例。** 检查涂层缺陷时，同心斑块向外扩展也会降低交并比。先核对两张图是否对应同一判定时刻，再分开报告面积约束与剩余差异。若主张位置移动，还需配准和位移证据。若原文只报告重叠程度，保留原结论即可。画面上突出两块区域时，注明哪一块是预测，哪一块是参照，以及各自时刻。不能让读者把两张历史标注当成模型预测与真值。
