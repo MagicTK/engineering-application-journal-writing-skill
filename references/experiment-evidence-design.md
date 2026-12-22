@@ -762,3 +762,11 @@ Use three short sections:
 For each item include location, current value, conflicting value or missing field, and requested correction. Do not send a generic reproducibility checklist when only two concrete errors exist.
 
 Preserve author-approved table fonts, widths, grouping, and float order during handoff. A large table should not be made unreadable to solve page composition; revise its evidence density or move secondary detail instead.
+
+## Check the support of each comparison
+
+For a paired evaluation, retain case identifiers and report both directions of a decision change at the fixed operating point. Separately test whether probability loss, ranking or calibration changed. For intermittent observations, compare cases that share the same cutoff and actual opportunities to observe a change. Check how many independent events contributed. Shared endpoints can inflate apparent persistence. Repeat the comparison on disjoint intervals and report how eligibility changed. If the usable cases change, a difference between summaries also reflects selection.
+
+For a nominal capacity limit, record the realized width after clipping by available inputs. A sensitivity plot can contain several labels for the same operating point. For independent repeats, count distinct runs. In a timing study, report the acquisition clock, arrival clock and timer boundaries. Describe training hardware separately from the inference device, and identify whether buffering, transfer and decoding enter the measurement. A simulation can establish feasibility under specified assumptions without measuring latency on a device.
+
+同一对照跨稿复用时，追到划分、输入、配置、预测文件及聚合方法。发现同值先核对条件，不能据此断定有误。出现方向反转时，先在同一版本复算整行，再决定能否保留原解释。见[对照与反例](rigor-and-handoff.md#revision-decisions)。

@@ -229,3 +229,11 @@ Keep editable support sources and build/history artifacts outside the authoritat
 upload set. An Overleaf-ready package is not a remote upload or publication claim.
 The pipeline reference contains the source inventory, resumption rules and a bounded
 reviewed-workflow lesson; case-specific typography and layout are not defaults.
+
+## Read the relation before checking its appearance
+
+Follow one variable from the diagram through its definition to the next use. Check the origin of each time index. For a window starting at t with L samples, a zero-based offset j maps to t+j and ends at t+L−1. On irregular grids, an offset counts observations. Use time stamps for elapsed time. Keep the symbolic span in a general method diagram. Report a particular duration in the experimental protocol. Preserve numerical axes for measured data and identifiers for actual process stages.
+
+A compact formula needs a sentence explaining the distinction it computes and a sentence showing who uses the result, wherever the surrounding context does not already supply them. Check the support of each operation separately. A window can have a valid level and no pair from which to compute a change. In an expanded panel, show which values are compared, which side receives the update and how an empty input is handled. Use a leader line for enlargement and a directed connector for an actual dependency.
+
+手绘示意与实验图分开处理。选用插画时，先检查场景中的观察对象，再检查每个局部图形对应的动作。颜色和上下标跨图保持一致，收掉无意义的套框。相同色块内的晕染若会被误读成数值变化就改为纯色。真实热图保留数值变化。转为可编辑图后试改一个标签和一条连线，再在最终栏宽核对图例、公式和相邻段落。只有期刊与素材使用条件允许时才采用生成式插画。见[逐图复核](rigor-and-handoff.md#revision-decisions)。

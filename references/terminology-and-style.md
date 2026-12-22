@@ -278,3 +278,9 @@ State the supported scope positively whenever possible. Put a necessary boundary
 For example, `We do not claim universal generalization` can become `The evaluation covers the specified operating conditions` when that is the supported scope. `This further clarifies the effectiveness of our framework` should become a specific measured finding or be deleted. Both changes require inspection of the actual evidence; they are not global replacements.
 
 See [the manuscript and evidence review](manuscript-coherence-and-comparative-visuals.md) for checking these choices across adjacent sentences, methods and experimental figures.
+
+## What changes when a word is removed?
+
+Expand each pronoun with each plausible antecedent. A receiver can compute a weight for an incoming value or for its own value. Both clauses are grammatical. Use the one the equation implements. Test the scope of a modifier the same way. “One average per interval can hide brief changes” specifies an operation. “One instrument cannot detect brief changes” makes a claim about hardware and needs different evidence.
+
+术语要追到计算对象。一个频带的均值不足以说明方法估计了时变频谱。保留含义必要的重复，尤其是发送端、接收端、权重的条件与权重所乘的量。检索频次帮助找候选，采用与否看定义、操作和当前稿。原文、建议替换和实际采纳的术语分别记录。见[逐句检验](rigor-and-handoff.md#revision-decisions)。

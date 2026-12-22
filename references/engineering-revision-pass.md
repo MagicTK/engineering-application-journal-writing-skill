@@ -1,5 +1,7 @@
 # From an industrial decision to an abstract, contributions and algorithm
 
+Use [corrections that transfer to another paper](rigor-and-handoff.md#revision-decisions) when an author challenges a sentence, a design or an attribution. Check both possible owners of a feature, the first exchange between branches and the exact experiment that would justify the verb. After a substantive review, record which check was missing or why the existing guidance was sufficient. Keep local preferences with their paper.
+
 Read the neighboring sentences and both paragraph boundaries after each consequential edit. Check [sentence roles and transitions](section-patterns.md) and review [actions and objects](verb-object-choices.md) with the [phrase index](phrase-coverage.md).
 
 [中文](engineering-revision-pass_CN.md) · [Sentence comparison sheet](../assets/templates/sentence-review.md) · [Evidence in the abstract](abstract-and-contribution-craft.md)

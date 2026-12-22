@@ -254,3 +254,21 @@ The sensors sampled at different rates. We generated an independent outage seque
 各传感器按不同频率采样。我们为各传感器独立生成中断序列，再统计中断重叠的时长。
 
 AM、SM 和 SWM 在上表中沿用指定论文的定义，条带状缺失也受原文构造方式限定。区间关系是描述实际掩码的另一种方法。报告多段中断时，先合并同一路的重叠区间，再给各路累计缺失时长、共同缺失时长及最长连续空档。报告在线结果时，只在收到新观测后标记恢复，勿让模型提前知道缺段的终点。
+
+## 14 恢复时点与信息来源 · Recovery and information sources
+
+Use these as descriptions of a study design. Define the relevant event and who could see the information. The phrases below do not name new model families.
+
+| English description | 中文表述 | 使用前核对 |
+|---|---|---|
+| first observation received after an outage | 中断后收到的首个观测 | 用到达记录核实。只有秒级汇总时，改称首个有记录的时间区间，不能写成最早到达帧。 |
+| first usable pair after an outage | 中断后的首个可用观测对 | 说明配对公差、质量条件和决策截止时刻。两路分别收到数据未必已经可以配对。 |
+| age of the latest available measurement | 最近可用测量距判断时刻的时长 | 以测量时刻为起点。传输延迟以接收时刻为终点。缓存中的旧值仍可读不等于已有新测量。 |
+| partial coverage within an interval | 区间内仅有部分观测 | 当期均值可算时，仍要另查首尾差、连续增量或联合损失所需的端点。 |
+| a report derived from available readings | 已有读数的文字转述 | 用相同字段和相同报告机会作对照，说明转换保留和舍弃了哪些信息。 |
+| a report from a separate observation | 另一次观察形成的报告 | 分开发生、记录完成、到达与判定时刻。独立链路传送同一相机内容只改变可达性。 |
+| a mismatch between a region and its description | 区域与描述错配 | 交换描述与区域的对应关系，尽量保持用词、长度、时刻与可用率不变。另做同义改写和同字段编码。 |
+
+**Example.** The observer reported a change before the decision deadline. We compared the message with a structured entry containing the same attributes. We then exchanged the two locations while keeping the words and delivery time fixed.
+
+假如文字和字段经过固定解析后给出同一向量，二者预测一致是实现检查。要检验自由文本的表达价值，还需让模型处理原句，并对照事实等量的字段、改写句和错配句。评估时分别报告相同候选上的分数变化和报警变化。见[信息增量的检查](rigor-and-handoff.md#revision-decisions)。

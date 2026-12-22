@@ -1,5 +1,7 @@
 # 从工业问题到摘要、贡献与算法
 
+每轮修订按[从一次改稿中提炼下一篇也能用的检查](rigor-and-handoff.md#revision-decisions)回查。短答先限定到作者所指的对象。把有歧义的代词分别还原，找两路信息最早相遇的位置，把一句贡献还原为可核对的计算和对照。修正后用同一例子复查，并说明原规范哪一处不够或为何无须增改。个案偏好留在本稿。
+
 每次改动都要核查前后句，跨段时再查上一段结尾和下一段开头。用[分节句式与衔接](section-patterns_CN.md)回查论证，用[动作与对象](verb-object-choices_CN.md)和[词项覆盖表](phrase-coverage.md)复核措辞。
 
 [English](engineering-revision-pass.md) · [逐句对读表](../assets/templates/sentence-review.md) · [摘要与证据范围](abstract-and-contribution-craft_CN.md)
