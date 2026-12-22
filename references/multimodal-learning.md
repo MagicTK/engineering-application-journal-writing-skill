@@ -95,3 +95,58 @@ Combine a task, an availability condition and a decision. Use a separate query f
 - 小样本异常检测　`("few-shot" OR "normal reference samples") AND "multimodal anomaly detection"`
 
 Return to the methods and tables. Record the independent unit, input subsets, condition at training and inference, denominator, metric, actual version and page. Count papers containing a phrase separately from total occurrences. Retain zero hits as a property of the sampled corpus. Keep private corpora, person-specific instructions and unpublished experiments outside the shared skill.
+
+## 7. Industrial decisions with incomplete inputs · 从工业决策区分研究问题
+
+Choose the target before designing a mask. Detection asks whether an anomaly is present. Diagnosis can mean identifying an abnormal operating condition or a fault type. Localization asks where or when it occurred. State which labels support each output. A mask that removes observations does not create a new fault class.
+
+| 现场问题 | 应交代的输入与目标 | 能定位困难的比较 |
+|---|---|---|
+| 某类传感器不再安装 | 训练时有成对记录，部署时长期只有一类观测。说明设备变化和新工况是否同时发生。 | 独立训练单路模型、联合训练后撤路、冻结剩余编码器重训分类层。若只改分类层已足够，先解释决策边界的变化。 |
+| 两种观测相继中断 | 按同一物理时钟列出各自应采、实到、有效的记录。说明目标时刻能否读取恢复后的数据。 | 同一目标重放几种中断次序，固定每路损失量、目标标签和允许的历史，比较中断前、期间与恢复后。 |
+| 记录已到，质量下降 | 暗光、遮挡、漂移和饱和仍可能有有效局部。明确失效标记来自设备还是模型。 | 完整、仅降质、仅缺失和两者并存使用相同样本。把已知故障标记与自行估计质量分开报告。 |
+| 输入端缺图，评价端有标注 | 人工隐藏的图像可保留独立副本供评分。真实空档没有图像时，交代是否另有工况记录。 | 分开列出判别和定位的有效分母。空白背景掩码、没有标注和无法判定对应不同情况。 |
+| 想加入文字说明 | 记录文字来源、生成时刻、接收时刻及所依赖的信号。静态说明属于先验，由现有信号生成的描述属于派生视图。 | 对照无文字、仅设备说明、时限内真实日志、同工况中打乱的日志。隐藏源信号时重新构造或撤去相应派生输入。 |
+
+**写作示例。** 某一路测量停止更新后，另一种测量可能仍能区分部分工况。若完整输入下训练的判别器依赖两路的共同变化，直接撤去一路所得的误差就同时包含信息损失和判别器失配。为分清两者，可先固定剩余信号的编码器，比较原判别器与在同类输入上重新拟合的判别器，再用独立训练的单路模型检验表示本身的判别能力。该比较只定位可能的原因，不能将三组分数视为严格可加的因果效应。
+
+**Writing example.** A missing stream removes some diagnostic information. It also changes the input to the classifier. To examine the second effect, keep the encoder fixed and fit a classifier on the retained stream using training data only. Compare both classifiers on the same test events. A separately trained single-stream model helps assess whether the retained representation still distinguishes the operating conditions.
+
+Read the experimental conditions in [training with missing images](https://doi.org/10.1016/j.measurement.2025.118278), [single-stream deployment](https://doi.org/10.1109/TII.2024.3396339), [industrial multimodal classification](https://doi.org/10.1109/TASE.2026.3658782) and [industrial inspection](https://doi.org/10.1109/TMECH.2025.3607147). Check the input available at inference in each case before transferring the argument.
+
+## 8. A shared clock and a decision deadline · 共同时间轴和判定时限
+
+For each stream keep a list of **scheduled sample indices**, timestamps and receipt times when available. Several readings may carry the same timestamp. Compute missing sample fractions from indices. Use durations only if an interval convention or a documented outage supports them. If a stream has no scheduled sample in a window, the fraction is undefined. An event-driven stream can be silent without losing any scheduled event.
+
+对两路中断区间的并集分别记为 $G_1$、$G_2$，并裁剪到同一观察窗 $W$。令 $d_m$ 为第 $m$ 路中断总时长，$c$ 为两路共同中断时长，$H$ 为窗长。四种互斥状态的时长为
+
+| 状态 | 时长 |
+|---|---|
+| 两路均可用 | $H-d_1-d_2+c$ |
+| 只有第一路可用 | $d_2-c$ |
+| 只有第二路可用 | $d_1-c$ |
+| 两路均不可用 | $c$ |
+
+可行范围为 $\max(0,d_1+d_2-H)\leq c\leq\min(d_1,d_2)$。固定两路各自的中断时长后，交集每增加一个时间单位，两路同时可用的时长也增加一个单位。因此，直接比较同步与错开中断，只能说明整体时间安排的影响。若要考察次序，保持四类时长不变，再匹配最近有效观测距判定时刻的时间、最长共同空档和目标所在状态。若无法同时满足，报告哪些条件一起改变。
+
+Separate the fraction of samples selected for masking from the fraction removed within those samples. If each step keeps at least one of $M$ scheduled modalities, the missing fraction over all modality–step pairs cannot exceed $1-1/M$. Check whether a published rate is a nominal setting, a rounded value or a measured fraction. A fraction over time steps has a different denominator.
+
+**应避免的推断。** 在预提取特征上置零不等于相机中断。两段序列中相同的相对位置不保证对应同一物理时段。补值时可以读到缺口两端，在线判别只能使用截至判定时刻已经到达的信息。信号恢复后的回溯修正单独评价，不回填当时的在线分数。
+
+Compare [missing dialogue modalities](https://doi.org/10.1109/TPAMI.2023.3234553), [tracking with missing observations](https://doi.org/10.1007/s11263-024-02311-4), [interrupted sensor channels](https://doi.org/10.1109/JSEN.2024.3388893) and [recovery after loss of satellite positioning](https://doi.org/10.1109/TIM.2023.3314802). These studies use different clocks and targets. The matched comparisons above are design recommendations.
+
+## 9. From a method name to a test · 从技术名称回到可验证的操作
+
+Use the two perspectives in [Wu et al., Fig. 2](https://openreview.net/pdf?id=tc7RFcx4hT#page=3). An approach may combine several mechanisms. Name the object changed by each mechanism before assigning a method family.
+
+| 主要改动 | 需要交代的技术细节 | 足以改变结论的对照 |
+|---|---|---|
+| 补回观测 | 说明检索样本的来源，或生成器以什么为条件。扩散、对抗生成和自编码器都可能输出原始量或隐特征。 | 同样的可见信息下，与不补、简单估计和直接判别比较。分别评价恢复误差与诊断错误。 |
+| 学习表征 | 说明哪些特征应靠近、哪些差异应保留。对比目标写清正负对来自什么时间、设备或事件。 | 比较全部对齐与只约束共同成分，检查由单路独立提供的判别信息是否被削弱。 |
+| 改变网络内的信息交换 | 明确查询来自哪一路、哪些键值可见、时间错位如何处理。蒸馏要指出教师可见而学生不可见的输入。 | 保持可见数据不变，比较同步配对、受控错配和关闭交互。教师或生成器在部署时若仍运行，计入时延。 |
+| 组合模型 | 分清单独训练、预测集成与路由。写清路由单位是样本、时间片、对象还是整段。 | 比较固定分支、按可用性查表和学习路由，匹配实际执行预算。 |
+| 加入语言或协作模块 | 区分类别语义、检索文本、独立记录和模型生成的补充说明。指明模型被冻结、微调还是只用于离线标注。 | 固定同一检索库和信息量，比较简单模板、单次生成和多步核查。检查错配说明会不会增加误报。 |
+
+Continual learning requires a sequence of updates and a retention test. Federated learning requires a defined client partition and communication protocol. A mixture of experts need not involve language models or agents. An attention map alone cannot identify a physical cause. Check [object-level expert routing](https://openaccess.thecvf.com/content/CVPR2025/html/Park_Resilient_Sensor_Fusion_Under_Adverse_Sensor_Failures_via_Multi-Modal_Expert_CVPR_2025_paper.html), [edge scheduling](https://doi.org/10.1109/JIOT.2026.3702723) and [generation with verification](https://doi.org/10.1109/TPAMI.2026.3696678) for contrasting roles.
+
+**选题与证据。** 测量与仪器论文需说明传感器实际失效方式、采集链路与判定时限。通用工业方法需在有实质区别的装置、工况或采样体系中验证同一判断。视觉应用或基准论文应让他人能复现划分、掩码和评分，说明新任务揭示了哪些已有设置看不出来的失败。若只在已有数据上增加人工掩码，准确命名为评价协议或衍生基准，说明原数据授权。先按炉次、运行或事件切分，再构造重叠窗口。逐条记录基线与类别覆盖。有效窗口数不能替代独立事件数。

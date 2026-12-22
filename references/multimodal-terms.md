@@ -162,3 +162,69 @@ Select the term that describes the available evidence. Each reading link gives a
 | abnormal region localization | 异常区域定位 | 以具有有效空间标注的目标作为评价单位。 | [原文](https://doi.org/10.1109/TCSVT.2024.3491865) |
 | intersection over union (IoU) | 交并比 | 写清前景和背景的处理、汇总方式及空掩码约定。 | [原文](https://doi.org/10.1109/TCSVT.2024.3491865) |
 | inference latency | 推断延迟 | 同机、同批量和精度下报告端到端时间。 | [原文](https://doi.org/10.1109/TMM.2026.3651119) |
+
+## Industrial tasks and method selection · 工业任务与方法选择
+
+The following expressions describe design choices. Reading links point to related settings. They do not imply that the source used the exact wording or performed the recommended control.
+
+下列术语用于区分实验条件。阅读链接提供相近任务或对照情形，术语和建议的核对办法不一定是原文的表述或已做实验。
+
+## 09 工业判断与参照 · Industrial decisions and reference data
+
+| English | 中文建议 | 使用前核对 | 对照阅读 |
+|---|---|---|---|
+| operating condition recognition | 工况识别 | 区分预先定义的工况，列出类别由谁、依据什么确定。 | [参照](https://doi.org/10.1109/TASE.2026.3658782) |
+| fault detection | 故障检测 | 明确故障判据，勿将视觉异常直接等同于已确认的设备故障。 | [参照](https://doi.org/10.1109/TII.2024.3396339) |
+| industrial anomaly detection | 工业异常检测 | 说明训练时是否见过异常，以及输出针对产品、设备还是过程。 | [参照](https://doi.org/10.1109/TMECH.2025.3607147) |
+| anomaly segmentation | 异常区域分割 | 交代目标帧、空间参照和背景帧的评分规则。 | [参照](https://doi.org/10.1109/TCSVT.2024.3491865) |
+| event-level evaluation | 事件级评价 | 说明事件边界、一次事件中的重复报警及匹配容差。没有边界时只报样本级表现。 | [参照](https://doi.org/10.1109/TCSVT.2024.3491865) |
+| decision time | 判定时刻 | 以当时可获得的观测为准，不能用恢复后的读数改写当时输出。 | [参照](https://doi.org/10.1109/TIM.2023.3314802) |
+| reference standard | 参照标准 | 列出独立核验来源。由输入派生的标记不自动等于独立的工艺真值。 | [参照](https://doi.org/10.1109/JSEN.2026.3744339) |
+| paired comparison | 配对比较 | 在相同目标、划分和标注上改变输入条件。明确配对单位是事件还是帧。 | [参照](https://www.sciencedirect.com/science/article/pii/S1566253517308242) |
+
+## 10 两路观测的时间关系 · Availability over time
+
+| English | 中文建议 | 使用前核对 | 对照阅读 |
+|---|---|---|---|
+| sample-level missingness | 样本级缺失 | 交代一个样本是一段记录还是单帧，以及缺失是否贯穿样本。 | [参照](https://doi.org/10.1016/j.measurement.2025.118278) |
+| frame-level missingness | 帧级缺失 | 注明移除画面、置零像素还是撤去对应特征。 | [参照](https://openaccess.thecvf.com/content/CVPR2024/html/Dai_A_Study_of_Dropout-Induced_Modality_Bias_on_Robustness_to_Missing_CVPR_2024_paper.html) |
+| utterance-level missingness | 话轮级缺失 | 按话轮与模态的组合计数。说明每轮是否至少保留一路。 | [参照](https://doi.org/10.1109/TPAMI.2023.3234553) |
+| element-wise masking | 逐元素遮蔽 | 一帧的部分维度缺失时，不能直接按缺帧计数。 | [参照](https://openreview.net/forum?id=fziKPqt90H) |
+| simultaneous outages | 同时中断 | 交代各设备中断的起止是否完全一致或仅有部分交集。 | [参照](https://doi.org/10.1109/JSEN.2024.3388893) |
+| staggered interruptions | 错时中断 | 起点不同的中断仍可能部分重叠，写明交集时长。 | [参照](https://link.springer.com/article/10.1007/s11263-024-02311-4) |
+| joint unavailability | 共同不可用 | 说明是两路都无新记录，还是历史缓存也无法使用。 | [参照](https://doi.org/10.1109/JSEN.2024.3388893) |
+| jointly observed interval | 共同观测区间 | 明确两路是否在同一时间格内都有读数，及格内最低覆盖条件。 | [参照](https://doi.org/10.1109/JSEN.2026.3744339) |
+| gap duration | 中断时长 | 按区间长度计，交代采样计划与边界，不以不同频率的丢失条数直接相加。 | [参照](https://www.sciencedirect.com/science/article/pii/S1566253517308242) |
+| loss of signal | 信号中断 | 区分记录空档与有设备日志支持的失联。 | [参照](https://doi.org/10.1109/TIM.2023.3314802) |
+| signal reacquisition | 信号重新获取 | 传感器恢复提供数据的时刻，区别于性能恢复到阈值的时刻。 | [参照](https://doi.org/10.1109/TIM.2023.3314802) |
+| retrospective correction | 回溯修正 | 说明使用了中断后哪些新观测，评分与在线结果分列。 | [参照](https://doi.org/10.1109/TIM.2023.3314802) |
+
+## 11 机制与作用对象 · Mechanisms and their targets
+
+| English | 中文建议 | 使用前核对 | 对照阅读 |
+|---|---|---|---|
+| modality-specific encoder | 模态专属编码器 | 指各模态分别编码的网络结构，不证明保留了独有信息。 | [参照](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Multi-Modal_Learning_With_Missing_Modality_via_Shared-Specific_Feature_Modelling_CVPR_2023_paper.html) |
+| shared and modality-specific representations | 共享表征与模态特有表征 | 给出哪些成分被对齐、哪一项约束保留单路差异。 | [参照](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Multi-Modal_Learning_With_Missing_Modality_via_Shared-Specific_Feature_Modelling_CVPR_2023_paper.html) |
+| feature imputation | 特征补全 | 恢复的对象是隐向量。若声称恢复了原始信号，应另给解码与原值评价。 | [参照](https://doi.org/10.1109/TGRS.2026.3697497) |
+| cross-modal distillation | 跨模态蒸馏 | 交代教师、学生分别可读哪些输入，以及部署时需要哪些分支。 | [参照](https://doi.org/10.1016/j.neucom.2026.133238) |
+| cross-modal attention | 跨模态注意力 | 列出查询、键值各来自哪一路，是否允许读取未来位置。 | [参照](https://doi.org/10.1109/jbhi.2026.3667308) |
+| mixture of experts | 混合专家模型 | 区分输入专属专家和不同容量专家，说明路由对象与实际执行数。 | [参照](https://openaccess.thecvf.com/content/CVPR2025/html/Park_Resilient_Sensor_Fusion_Under_Adverse_Sensor_Failures_via_Multi-Modal_Expert_CVPR_2025_paper.html) |
+| expert routing | 专家路由 | 给出按对象、序列、样本还是标记选择分支的依据。 | [参照](https://openaccess.thecvf.com/content/ICCV2025/html/Tan_What_You_Have_is_What_You_Track_Adaptive_and_Robust_ICCV_2025_paper.html) |
+| latency-aware routing | 考虑时延的路由 | 明确实际计时条件与预算，列明预处理、选择和推断代价。 | [参照](https://doi.org/10.1109/JIOT.2026.3702723) |
+| classifier refitting | 分类器重拟合 | 编码器保持不变，只用训练集按可用输入重训分类器，测试仅评价。 | [参照](https://openreview.net/forum?id=W8h9lBlAvt) |
+| class descriptions | 类别描述 | 类别文本属于语义先验，不得按单样本真实标签选取描述。 | [参照](https://doi.org/10.1109/TGRS.2026.3697497) |
+| retrieval-augmented generation | 检索增强生成 | 给出索引库构建时间和排除同一事件片段的规则。 | [参照](https://openaccess.thecvf.com/content/ICCV2025/html/Pipoli_MissRAG_Addressing_the_Missing_Modality_Challenge_in_Multimodal_Large_Language_ICCV_2025_paper.html) |
+| agentic workflow | 智能体工作流程 | 写出不同步骤怎样生成、检验和更新候选，不把模型数量当作依据。 | [参照](https://doi.org/10.1109/TPAMI.2026.3696678) |
+| modality combination generalization | 对未见模态组合的泛化 | 训练期间排除目标组合，同时说明组成它的各单路是否已见。 | [参照](https://doi.org/10.1007/s11431-025-3294-3) |
+| parameter-efficient adaptation | 参数高效适配 | 同时报告可训练参数、部署总参数与执行开销。 | [参照](https://doi.org/10.1109/TMECH.2025.3607147) |
+
+## 12 研究设定与评价 · Learning settings and evaluation
+
+| English | 中文建议 | 使用前核对 | 对照阅读 |
+|---|---|---|---|
+| multimodal federated learning | 多模态联邦学习 | 不同客户端缺路与同一客户端内部的时序缺失分开建模。 | [参照](https://proceedings.neurips.cc/paper_files/paper/2025/hash/7c8c0db90a14c7a2db9475e52dc343a9-Abstract-Conference.html) |
+| continual multimodal learning | 持续多模态学习 | 交代任务或输入组合的到达顺序、历史数据访问与遗忘评价。 | [参照](https://ojs.aaai.org/index.php/AAAI/article/view/39561) |
+| few-shot adaptation | 少样本适配 | 说明目标工况提供了多少个相互独立的已标注事件。 | [参照](https://doi.org/10.1109/TMECH.2025.3649879) |
+| test-time adaptation | 测试时适应 | 区分逐样本重置和跨样本更新，明确顺序与标签可见性。 | [参照](https://openreview.net/forum?id=xJMHBa9LwL) |
+| risk–coverage curve | 风险与覆盖率曲线 | 在每个接受比例下报告已判样本的错误，并单列暂缓判定的阳性比例。 | [参照](https://proceedings.mlr.press/v97/geifman19a.html) |
+| deployment-time missingness | 部署阶段缺失 | 区分推断时某路长期不可用、偶发中断与训练数据不齐。 | [参照](https://doi.org/10.1109/TII.2024.3396339) |
