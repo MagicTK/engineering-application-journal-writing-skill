@@ -1,6 +1,6 @@
 # Multimodal learning in industrial applications · 工业多模态学习
 
-[Multimodal terminology · 中英术语表](multimodal-terms.md) · [Topic playbooks · 工程专题](topic-playbooks.md) · [Missing measurements](diagnosis-with-missing-measurements.md) · [Incomplete reference labels](when-the-reference-is-missing.md)
+[Missing modalities and decision timing · 模态缺失与决策时序](missing-modalities.md) · [Multimodal terminology · 中英术语表](multimodal-terms.md) · [Topic playbooks · 工程专题](topic-playbooks.md) · [Missing measurements](diagnosis-with-missing-measurements.md) · [Incomplete reference labels](when-the-reference-is-missing.md)
 
 A camera stops updating while a current sensor continues to report values. A different line has video and current but only a shift-level fault label. A third line has three independently annotated fault events. These situations change different parts of the learning problem. Start with the decision, then identify what is observed, what is labeled and what counts as an independent example.
 
