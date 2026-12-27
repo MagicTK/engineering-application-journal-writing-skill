@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="79mm" viewBox="0 0 1140 500" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Paired estimates of pump power with a shared sensor history</title>
+  <desc id="figure-description">A timely log entry states that a bypass is on. A decoder extracts the valve state. A fixed regressor estimates power twice, using the same sensor history with either the decoded value or a blank. The difference measures model sensitivity to the field.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#29495d"/></marker>
+    <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#a94a28"/></marker>
+  </defs>
+  <rect width="1140" height="500" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#193b52" font-size="19" stroke-linecap="round" stroke-linejoin="round">
+    <g id="detail-guides" fill="none" stroke-width="2.2" stroke-dasharray="4 6">
+      <path d="M305 194V224" stroke="#3472a0"/>
+      <path d="M558 284V326" stroke="#127970"/>
+      <path d="M843 194V224" stroke="#74578b"/>
+    </g>
+    <g id="arrival-detail">
+      <rect x="12" y="10" width="464" height="184" rx="13" stroke="#8eb4ce" stroke-width="1.5" fill="#f5f9fd"/>
+      <text x="31" y="40" fill="#1e5989" font-size="21">(a) Receipt time and deadline</text>
+      <g stroke="#29495d" stroke-width="2" fill="none" marker-end="url(#tip)"><path d="M125 95H446"/><path d="M125 151H446"/></g>
+      <g fill="#29495d"><text x="31" y="102">On time</text><text x="31" y="158">Late</text></g>
+      <path d="M315 72V169" fill="none" stroke="#315772" stroke-width="2.3" stroke-dasharray="5 5"/>
+      <text x="315" y="65" text-anchor="middle">Cutoff</text>
+      <circle cx="198" cy="95" r="7" fill="#266892"/>
+      <text x="198" y="123" text-anchor="middle" fill="#1e5989">Received</text>
+      <circle cx="371" cy="151" r="7" fill="#ae4c25"/>
+      <text x="371" y="180" text-anchor="middle" fill="#96401d">Received</text>
+    </g>
+    <g id="paired-detail">
+      <rect x="495" y="10" width="633" height="184" rx="13" stroke="#b6a1c8" stroke-width="1.5" fill="#faf7fc"/>
+      <text x="514" y="40" fill="#664281" font-size="21">(c) Shared sensor history and model weights</text>
+      <g stroke="#74578b" fill="#fff" stroke-width="1.6">
+        <rect x="514" y="60" width="137" height="108" rx="8"/>
+        <rect x="710" y="59" width="157" height="44" rx="8"/>
+        <rect x="710" y="130" width="157" height="44" rx="8"/>
+      </g>
+      <path d="M529 112 540 98 555 104 569 80 578 87 592 80 603 91 613 70 625 82 638 76" stroke="#684a84" stroke-width="2.5" fill="none"/>
+      <text x="582" y="147" text-anchor="middle">History <tspan font-family="Georgia, serif" font-style="italic">x</tspan></text>
+      <path d="M651 114H680" stroke="#29495d" stroke-width="2" fill="none"/>
+      <circle cx="680" cy="114" r="3.7" fill="#29495d"/>
+      <g stroke="#29495d" stroke-width="2" fill="none" marker-end="url(#tip)">
+        <path d="M680 114V81H709"/>
+        <path d="M680 114V152H709"/>
+        <path d="M867 81H953V94"/>
+        <path d="M867 152H953V138"/>
+        <path d="M975 116H1024"/>
+      </g>
+      <g font-size="21" text-anchor="middle">
+        <text x="789" y="88"><tspan font-family="Georgia, serif" font-style="italic">f</tspan> (x, on)</text>
+        <text x="789" y="159"><tspan font-family="Georgia, serif" font-style="italic">f</tspan> (x, blank)</text>
+        <circle cx="953" cy="116" r="21" fill="#eee6f5" stroke="#74578b" stroke-width="1.7"/>
+        <text x="953" y="123" font-size="27">−</text>
+        <text x="909" y="72" font-size="17" fill="#664281">A</text>
+        <text x="909" y="144" font-size="17" fill="#664281">B</text>
+        <text x="1067" y="112" font-size="22" fill="#664281">ΔP</text><text x="1067" y="138" font-size="18" fill="#664281">A − B</text>
+      </g>
+    </g>
+    <g id="central-flow" stroke-width="2">
+      <rect x="12" y="224" width="151" height="60" rx="10" fill="#f1f5f7" stroke="#6c8595"/>
+      <rect x="202" y="224" width="206" height="60" rx="10" fill="#e0effb" stroke="#3472a0"/>
+      <rect x="448" y="224" width="220" height="60" rx="10" fill="#daf2eb" stroke="#127970"/>
+      <rect x="735" y="224" width="216" height="60" rx="10" fill="#efe7f5" stroke="#74578b"/>
+      <rect x="991" y="224" width="137" height="60" rx="10" fill="#f1f5f7" stroke="#6c8595"/>
+      <g text-anchor="middle" font-size="21">
+        <text x="87" y="261">“Bypass on”</text>
+        <text x="305" y="261" fill="#1e5989">(a) Receipt check</text>
+        <text x="558" y="261" fill="#10655f">(b) Field decoding</text>
+        <text x="843" y="261" fill="#664281">(c) Paired readout</text>
+        <text x="1059" y="261">ΔP (kW)</text>
+      </g>
+      <g stroke="#29495d" fill="none" marker-end="url(#tip)">
+        <path d="M163 254H200"/>
+        <path d="M408 254H446"/>
+        <path d="M668 254H733"/>
+        <path d="M951 254H989"/>
+      </g>
+      <text x="701" y="243" font-size="18" text-anchor="middle" fill="#10655f">on</text>
+    </g>
+    <g id="excluded-inputs">
+      <path d="M305 284V305H118V345" fill="none" stroke="#a94a28" stroke-width="2" marker-end="url(#end)"/>
+      <path d="M485 284V305H305" fill="none" stroke="#a94a28" stroke-width="2"/>
+      <circle cx="305" cy="305" r="3.7" fill="#a94a28"/>
+      <text x="394" y="321" text-anchor="middle" fill="#96401d" font-size="17">Unknown</text>
+      <text x="184" y="330" text-anchor="middle" fill="#96401d">Late</text>
+      <rect x="12" y="348" width="212" height="96" rx="11" fill="#fff6ec" stroke="#cc8f71" stroke-width="1.5"/>
+      <g text-anchor="middle" fill="#8b3b1e">
+        <text x="118" y="388">Skip the pair</text>
+        <text x="118" y="415">at this cutoff</text>
+      </g>
+    </g>
+    <g id="decoding-detail">
+      <rect x="246" y="326" width="573" height="162" rx="13" stroke="#7fb8b3" stroke-width="1.5" fill="#f3fbf9"/>
+      <text x="264" y="357" fill="#10655f" font-size="21">(b) Bypass state</text>
+      <g fill="#fff" stroke="#54a09a" stroke-width="1.5">
+        <rect x="265" y="379" width="105" height="47" rx="7"/>
+        <rect x="376" y="379" width="66" height="47" rx="7" fill="#d2eee9"/>
+      </g>
+      <g text-anchor="middle">
+        <text x="317" y="409">Bypass</text><text x="409" y="409" fill="#10655f">on</text>
+        <text x="318" y="458">Field</text><text x="409" y="458">Value</text>
+      </g>
+      <path d="M454 403H497" stroke="#29495d" stroke-width="2" marker-end="url(#tip)"/>
+      <rect x="506" y="379" width="85" height="47" rx="7" fill="#d2eee9" stroke="#127970" stroke-width="2"/>
+      <rect x="597" y="379" width="85" height="47" rx="7" fill="#fff" stroke="#84989f" stroke-width="1.5"/>
+      <rect x="688" y="379" width="112" height="47" rx="7" fill="#fff" stroke="#84989f" stroke-width="1.5"/>
+      <path d="M519 402 525 409 535 394" stroke="#10655f" stroke-width="2.6" fill="none"/>
+      <g text-anchor="middle"><text x="560" y="409" fill="#10655f">On</text><text x="639" y="409">Off</text><text x="744" y="409">Unknown</text><text x="653" y="458">Decoded state</text></g>
+    </g>
+    <g id="line-key">
+      <path d="M850 369H903" fill="none" stroke="#29495d" stroke-width="2" marker-end="url(#tip)"/>
+      <path d="M850 407H903" fill="none" stroke="#5f7181" stroke-width="2.2" stroke-dasharray="4 6"/>
+      <path d="M850 445H903" fill="none" stroke="#a94a28" stroke-width="2" marker-end="url(#end)"/>
+      <text x="918" y="375">Data flow</text><text x="918" y="413">Module detail</text><text x="918" y="451">Excluded input</text>
+    </g>
+  </g>
+</svg>
